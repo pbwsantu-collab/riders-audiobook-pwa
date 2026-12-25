@@ -1,14 +1,26 @@
 # Riders to the Sea: bilingual audiobook (PWA)
 
-Riders to the Sea: bilingual audiobook (PWA)
+A Progressive Web App for listening to *Riders to the Sea* by J. M. Synge with English + Bengali text, sound effects, and TTS.
 
-1. Export your script doc as Markdown, rename it script.md, and put it in this folder.
-2. Upload the folder to any HTTPS host (Netlify, Vercel, GitHub Pages),
-   or a Next.js public/ folder. To test on a computer: python3 -m http.server
-3. Open in Chrome on Android, then menu > Install app (iPhone: Share > Add to Home Screen).
+## How to use
 
-Bengali voice (Android): Settings > Text-to-speech > Google > install Bengali (India).
-Your own recordings (optional): audio/en/142-3.mp3 and audio/bn/142-3.mp3
-(page 142, third line on screen, counting sound cues). Recordings need
-an internet connection.
-After changing script.md, open the app and clear site data if you had loaded a file by hand.
+1. Open the app (GitHub Pages, Netlify, Vercel, or local `python3 -m http.server`).
+2. The app will automatically load `script.md` if present.
+3. If the script is missing or empty, use the file picker to select a Markdown script.
+4. Choose language mode (Both / English only / বাংলা only), page, and speed.
+5. Press **Play**. Sound effects play automatically when SFX/MUSIC cues appear.
+
+## Bengali voice (Android)
+Settings → Text-to-speech → Google → install **Bengali (India)**.
+
+iOS uses the system Bengali voice if available.
+
+## Files
+- `index.html`, `app.js`, `parser.js`, `sfx.js`, `style.css`, `sw.js`, `manifest.json`
+- `script.md` – the bilingual script with page markers and SFX cues (partial in repo; full version available from the conversation artifacts)
+- Icons: add `icon-192.png` and `icon-512.png` for install prompt.
+
+## Optional recordings
+Place MP3s at `audio/en/<page>-<line>.mp3` and `audio/bn/<page>-<line>.mp3` to use your own voice instead of TTS.
+
+After changing `script.md`, clear site data if the old version was cached.
