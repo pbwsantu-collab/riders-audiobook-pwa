@@ -1,1032 +1,691 @@
-<!doctype html>
+<!DOCTYPE html>
 <html lang="en">
 <head>
-<meta charset="utf-8">
-<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
-<meta name="theme-color" content="#0d3b4a">
-<title>Riders to the Sea: bilingual audiobook</title>
-<link rel="manifest" href="data:application/manifest+json,%7B%22name%22%3A%20%22Riders%20to%20the%20Sea%20Audiobook%22%2C%20%22short_name%22%3A%20%22Riders%22%2C%20%22display%22%3A%20%22standalone%22%2C%20%22background_color%22%3A%20%22%230d3b4a%22%2C%20%22theme_color%22%3A%20%22%230d3b4a%22%2C%20%22icons%22%3A%20%5B%7B%22src%22%3A%20%22data%3Aimage/png%3Bbase64%2CiVBORw0KGgoAAAANSUhEUgAAAMAAAADACAIAAADdvvtQAAAECklEQVR4nO3cwXHUQBCG0THlCwdIgFAgAoiICIiIDEiFBLhw5UCVcWG8rPTP9DTLe1coqbX6vDZmW3ev3r4fcNaL3QPwbxMQEQERERARAREREBEBEREQEQERERARAREREBEBEREQEQERERARAREREBEBEREQEQERERARAREREBEBEREQEQERERARAREREBEBEREQEQERud89AL98/fj9uT968%2Bll5STXu/OIuw4upPNYw4wEtNmV6TzWKiMBbXMinceaZOSH6D3CeqYcYQoBbTDr3ndoSEDV5t717Q0JqNSK%2B723IQEREVCddW8VG9%2BEBEREQEVWv0nsehMSEBEBERFQhZrvL1u%2BiwmIiICICIiIgIgIiIiAiAiIiIAq1Hz8dMuHXAVEREBEBFRk9feXXUsaAiIioDrr3iQ27ogJiIiASq14q9i7oiqganPv9/YFZwFtMOuub69nCGiX/N53qGd4Osd2Hu/CBB4wxQQeccd/xw/RRAREREBEBEREQEQERERARAREREBEBEREQEQERERARAREREBEBEREQEQERERARAREREBEBEREQEQERERARAREREBEBETkfvcAY4zx7cvny3/h9bsPTSYZnYYpm%2BSCbU/nuOZW/dH0V%2B30JKPTMLtiqg4ouVu/CV%2ByiZOMTsMUl1QX0Nwb9uDE67VoktFpmLKMKgJad8MeXPl6FUwyOg1TkNHyf4XV3LNrzlIzyZUn6vOyhNa%2BA115AX/9QsmPM2uSVsNMvKjTFgZ0%2BfJOX9WJwy769/C5w/Z5WaZYFdCF65lyMdcff/UkrYYpuNjfLAnoucso%2B63Jw4nKJmk1TOVV1/1Xxorpzx1z0ddin2EqfxW0JKCnF7Duki6fq3KSVsOUnavih%2BiCL4if53ruRJWTtBrm8iRTeFI9ER/nICIgIgIiIiAiAiIiICICIiIgIgIiIiAiAiJisfDYJKPTMBYLz%2Bizyzc6DWOx8LA%2Bu3yj0zAWC4/ps8s3Og1jsfCYPrt8o9MwFgtnnsVi4QoWC49N0moYi4VFh7VYaLHw/PEtFk48/lMWC29wGIuFa49psXAii4W3OYzFwjPn6rDL12oYi4V05%2BMcRAREREBEBEREQEQERERARAREREBEBEREQEQsFh6bZHQaxmLhGX12%2BUanYSwWHtZnl290GsZi4TF9dvlGp2EsFh7TZ5dvdBrGYuHMs1gsXMFi4bFJWg1jsbDosBYLLRaeP77FwonHf8pi4Q0OY7Fw7TEtFk5ksfA2h7FYeOZcHXb5Wg1jsZDufJyDiICICIiIgIgIiIiAiAiIiICICIiIgIgIiIiAiAiIiICICIiIgIgIiIiAiAiIiICICIiIgIgIiIiAiAiIiICICIiIgIgIiMgPHAU2IfhyeYwAAAAASUVORK5CYII%3D%22%2C%20%22sizes%22%3A%20%22192x192%22%2C%20%22type%22%3A%20%22image/png%22%7D%2C%20%7B%22src%22%3A%20%22data%3Aimage/png%3Bbase64%2CiVBORw0KGgoAAAANSUhEUgAAAgAAAAIACAIAAAB7GkOtAAAPf0lEQVR4nO3cwZHbxhaGUejVbLyQE3AocgRSRI7AETkDpeIEvPH2LegaQSRIYkDgorv/c9Z2VfedbnwEpdGnz1%2B%2BTgDk%2Bd/ZCwDgHAIAEEoAAEIJAEAoAQAIJQAAoQQAIJQAAIQSAIBQAgAQSgAAQgkAQCgBAAglAAChBAAglAAAhBIAgFACABBKAABCCQBAKAEACCUAAKEEACCUAACEEgCAUAIAEEoAAEIJAEAoAQAIJQAAoQQAIJQAAIQSAIBQAgAQSgAAQgkAQCgBAAglAAChBAAglAAAhBIAgFACABBKAABCCQBAKAEACCUAAKEEACCUAACEEgCAUAIAEEoAAEIJAEAoAQAIJQAAoQQAIJQAAIQSAIBQAgAQSgAAQgkAQCgBAAglAAChBAAglAAAhBIAgFACABBKAABCCQBAKAEACCUAAKEEACCUAACEEgCAUAIAEEoAAEIJAEAoAQAIJQAAoQQAIJQAAIQSAIBQAgAQSgAAQgkAQCgBAAglAAChBAAglAAAhBIAgFACABBKAABCvZ29AKAbf//x75r/7Lc/fzl6Jezi0%2BcvX89eA9ColU/8x/SgWQIAXNvluX9LCVojAMB/Dnru31KCRggAUPfon5OB0wkARDvl0T8nAycSAAh1%2BqN/TgZOIQAQp6lH/5wMFPOLYJCl2af/1PbahiQAEKT9J2z7KxyJr4AgQncPVl8HFfAGAOPr7uk/9bnm7ggADK7fJ2m/K%2B%2BFAMDIen%2BG9r7%2BxgkADGuMp%2BcYu2iTAMCYRnpujrSXpggADGi8J%2BZ4O2qBAMBoRn1WjrqvEwkAQCgBgKGM/TF57N3VEwAYR8LzMWGPZQQABpHzZMzZ6dEEACCUAMAI0j4Up%2B33IAIAEEoAoHuZH4czd70vAQAIJQDQt%2BQPwsl734UAAIQSAOiYj8Am8AoBAAglAAChBAB65duPC3PYTAAAQgkAQCgBgC753mPONLYRAIBQAgAQSgAAQgkAQCgBgP74M89bZrKBAACEEgCAUAIAEEoAAEIJAEAoAQAIJQAAoQQAIJQAAIQSAIBQAgAQSgAAQgkA9Oe3P385ewnNMZMNBAAglAAAhBIAgFACABBKAKBL/sxzzjS2EQCAUAIAEEoAoFe%2B97gwh80EACCUAACEEgDomG8/TOAVAgAQSgCgb8kfgZP3vgsBAAglANC9zA/CmbvelwAAhBIAGEHax%2BG0/R5EAABCCQAMIudDcc5OjyYAMI6EJ2PCHssIAAxl7Ofj2LurJwAAoQQARjPqx%2BRR93UiAYABjfesHG9HLRAAGNNIT8yR9tIUAYBhjfHcHGMXbRIAGFnvT8/e1984AYDB9fsM7XflvRAAGF%2BPT9Ie19ydT5%2B/fD17DUCRv//49%2BwlPOfRX8YbAARp/9na/gpHIgCQpeUnbMtrG5KvgCBUU18HefSfQgAg2ukZ8Og/kQAA52TAo/90AgD8pywDHv2NEADg2kEl8NxvjQAAd%2B1SAs/9ZgkAsNbKHnji90IAAEL5RTCAUAIAEEoAAEIJAEAoAQAIJQAAoQQAIJQAAIQSAIBQAgAQSgAAQgkAQCgBAAglAAChBAAglAAAhBIAgFACABBKAABCCQBAKAEACCUAAKEEACCUAACEEgCAUAIAEEoAAEIJAEAoAQAIJQAAoQQAIJQAAIQSAIBQAgAQSgAAQgkAQCgBAAglAAChBAAglAAAhBIAgFACABBKAABCCQBAKAEACCUAAKEEACCUAACEEgCAUAIAEEoAAEIJAEAoAQAIJQAAoQQAIJQAAIQSAIBQAgAQSgAAQgkAQCgBAAglAAChBAAglAAAhBIAgFACABBKAABCCQBAKAEACCUAAKEEACCUAACEEgCAUAIAEEoAAEIJAEAoAQAIJQAAoQQAIJQAAIR6O3sBcf75/tfm//fX37/tuJIQBl7MwDvy6fOXr2evYWSvXIY1XJgrBl7MwLsmADs7%2Bj48FnhbDLyYgY9EAHZw7pW4Z%2BCrYuDFDHxUArBdm7fi1jD3xMCLGfjwBODDerkVtzq9JwZezMBzCMAH9Hsx5jq6JAZezMDTCMAqY1yMucYviYEXM/BMAvDEeBdjrsFLYuDFDDyZANw19sWYa%2BSSGHgxA0cAFuRcjLkTL4mBFzNwLgTgJ5kXY674khi4gReTgTn/GNwP7sZUOwQDnwy8nCHMeQOYJmdiyaEflAz8loEX8yoweQOY3I07jhuLgS8y8GLGMgmAQ/DAEcMx8AcMvJjhRH8FdNaPf9u7Z1%2BrXdTXFvpa7aK%2BttDXaseQG4Ca03b02epoFx0t9YGOdtHRUh8YYxfNCg3AoafqrMPU8qZaXttmLW%2Bq5bVtNuSmzpUYgIOOUTsHqLUNtrae3bW2wdbWs7vhN1gmLgC7H52WD00Lm21hDWVa2GwLaygTtdkjZAVgx%2BPS10E5a%2BMG/joDXyN24y8KCsBeR6Tf81E8AQM38GIm8FEpAdjlZIxxLGpGYeDvDLyYUayX/otg6w1zIHrZSC/rfKqXjfSyzqeG2UiBiDeAFz8RjHqejhuLgS8y8GLG8tT4bwAOwT0H/U1zA7/HwIu1/LsUjXg7ewHtGvhivLvssZGDbuDFDBxfAS1LuBtzHx3R4/kY%2BFMGXmzfgQ8jIgAX609AyM/%2Bysr5rB%2BOgT9m4MV2H/gAggJw8fQQRP34rxwxHAN/wMCLGc6VuD8D8J3gNpsvhoFvY%2BDF0h79F3FvAHO3lyTzEMwdOhMDv2XgxcxkLjoA08%2BnIfkczL3P5IiBGPgtAy926MD7EvcV0BXvy4uOuxgGvsjAi3n0X6S/AQDEGv83gQFYJAAAoQQAIJQAAIQSAIBQAgAQSgAAQgkAQCgBAAglAAChBAAglAAAhBIAgFACABBKAABCCQBAKAEACCUAAKEEACCUAACEEgCAUAIAEEoAAEIJAEAoAQAIJQAAoQQAIJQAAIQSAIBQAgAQ6u3sBcT55/tfm//fX3//tuNKQhh4MQPvyKfPX76evYaRvXIZ1nBhrhh4MQPvmgDs7Oj78FjgbTHwYgY%2BEgHYwblX4p6Br4qBFzPwUQnAdm3eilvD3BMDL2bgwxOAD%2BvlVtzq9J4YeDEDzyEAH9DvxZjr6JIYeDEDTyMAq4xxMeYavyQGXszAMwnAE%2BNdjLkGL4mBFzPwZAJw19gXY66RS2LgxQwcAViQczHmTrwkBl7MwLkQgJ9kXoy54kti4AZeTAbm/GNwP7gbU%2B0QDHwy8HKGMOcNYJqciSWHflAy8FsGXsyrwOQNYHI37jhuLAa%2ByMCLGcskAA7BA0cMx8AfMPBihhP9FdBZP/5t7559rXZRX1voa7WL%2BtpCX6sdQ24Aak7b0Wero110tNQHOtpFR0t9YIxdNCs0AIeeqrMOU8ubanltm7W8qZbXttmQmzpXYgAOOkbtHKDWNtjaenbX2gZbW8/uht9gmbgA7H50Wj40LWy2hTWUaWGzLayhTNRmj5AVgB2PS18H5ayNG/jrDHyN2I2/KCgAex2Rfs9H8QQM3MCLmcBHpQRgl5MxxrGoGYWBvzPwYkaxXvovgq03zIHoZSO9rPOpXjbSyzqfGmYjBSLeAF78RDDqeTpuLAa%2ByMCLGctT478BOAT3HPQ3zQ38HgMv1vLvUjTi7ewFtGvgi/HussdGDrqBFzNwfAW0LOFuzH10RI/nY%2BBPGXixfQc%2BjIgAXKw/ASE/%2Bysr57N%2BOAb%2BmIEX233gAwgKwMXTQxD1479yxHAM/AEDL2Y4V%2BL%2BDMB3gttsvhgGvo2BF0t79F/EvQHM3V6SzEMwd%2BhMDPyWgRczk7noAEw/n4bkczD3PpMjBmLgtwy82KED70vcV0BXvC8vOu5iGPgiAy/m0X%2BR/gYAEGv83wQGYJEAAIQSAIBQAgAQSgAAQgkAQCgBAAglAAChBAAglAAAhBIAgFACABBKAABCCQBAKAEACCUAAKEEACCUAACEEgCAUAIAEEoAAEIJAEAoAQAIJQAAoQQAIJQAAIQSAIBQAgAQSgAAQgkAQCgBAAj1dvYC4vzz/a/N/%2B%2Bvv3/bcSUhDLyYgXfk0%2BcvX89ew8heuQxruDBXDLyYgXdNAHZ29H14LPC2GHgxAx%2BJAOzg3Ctxz8BXxcCLGfioBGC7Nm/FrWHuiYEXM/DhCcCH9XIrbnV6Twy8mIHnEIAP6PdizHV0SQy8mIGnEYBVxrgYc41fEgMvZuCZBOCJ8S7GXIOXxMCLGXgyAbhr7Isx18glMfBiBo4ALMi5GHMnXhIDL2bgXAjATzIvxlzxJTFwAy8mA3P%2BMbgf3I2pdggGPhl4OUOY8wYwTc7EkkM/KBn4LQMv5lVg8gYwuRt3HDcWA19k4MWMZRIAh%2BCBI4Zj4A8YeDHDif4K6Kwf/7Z3z75Wu6ivLfS12kV9baGv1Y4hNwA1p%2B3os9XRLjpa6gMd7aKjpT4wxi6aFRqAQ0/VWYep5U21vLbNWt5Uy2vbbMhNnSsxAAcdo3YOUGsbbG09u2ttg62tZ3fDb7BMXAB2PzotH5oWNtvCGsq0sNkW1lAmarNHyArAjselr4Ny1sYN/HUGvkbsxl8UFIC9jki/56N4AgZu4MVM4KNSArDLyRjjWNSMwsDfGXgxo1gv/RfB1hvmQPSykV7W%2BVQvG%2BllnU8Ns5ECEW8AL34iGPU8HTcWA19k4MWM5anx3wAcgnsO%2BpvmBn6PgRdr%2BXcpGvF29gLaNfDFeHfZYyMH3cCLGTi%2BAlqWcDfmPjqix/Mx8KcMvNi%2BAx9GRAAu1p%2BAkJ/9lZXzWT8cA3/MwIvtPvABBAXg4ukhiPrxXzliOAb%2BgIEXM5wrcX8G4DvBbTZfDAPfxsCLpT36L%2BLeAOZuL0nmIZg7dCYGfsvAi5nJXHQApp9PQ/I5mHufyREDMfBbBl7s0IH3Je4roCvelxcddzEMfJGBF/Pov0h/AwCINf5vAgOwSAAAQgkAQCgBAAglAAChBAAglAAAhBIAgFACABBKAABCCQBAKAEACCUAAKEEACCUAACEEgCAUAIAEEoAAEIJAEAoAQAIJQAAoQQAIJQAAIQSAIBQAgAQSgAAQgkAQCgBAAglAAChBAAglAAAhBIAgFACABBKAABCCQBAKAEACCUAAKEEACCUAACEEgCAUAIAEEoAAEIJAEAoAQAIJQAAoQQAIJQAAIQSAIBQAgAQSgAAQgkAQCgBAAglAAChBAAglAAAhBIAgFACABBKAABCCQBAKAEACCUAAKEEACCUAACEEgCAUAIAEEoAAEIJAEAoAQAIJQAAoQQAIJQAAIQSAIBQAgAQSgAAQgkAQCgBAAglAACh/g9gl1hLDvWDuQAAAABJRU5ErkJggg%3D%3D%22%2C%20%22sizes%22%3A%20%22512x512%22%2C%20%22type%22%3A%20%22image/png%22%7D%5D%7D">
-<link rel="apple-touch-icon" href="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAMAAAADACAIAAADdvvtQAAAECklEQVR4nO3cwXHUQBCG0THlCwdIgFAgAoiICIiIDEiFBLhw5UCVcWG8rPTP9DTLe1coqbX6vDZmW3ev3r4fcNaL3QPwbxMQEQERERARAREREBEBEREQEQERERARAREREBEBEREQEQERERARAREREBEBEREQEQERERARAREREBEBEREQEQERERARAREREBEBEREQEQERud89AL98/fj9uT968+ll5STXu/OIuw4upPNYw4wEtNmV6TzWKiMBbXMinceaZOSH6D3CeqYcYQoBbTDr3ndoSEDV5t717Q0JqNSK+723IQEREVCddW8VG9+EBEREQEVWv0nsehMSEBEBERFQhZrvL1u+iwmIiICICIiIgIgIiIiAiAiIiIAq1Hz8dMuHXAVEREBEBFRk9feXXUsaAiIioDrr3iQ27ogJiIiASq14q9i7oiqganPv9/YFZwFtMOuub69nCGiX/N53qGd4Osd2Hu/CBB4wxQQeccd/xw/RRAREREBEBEREQEQERERARAREREBEBEREQEQERERARAREREBEBEREQEQERERARAREREBEBEREQEQERERARAREREBEBETkfvcAY4zx7cvny3/h9bsPTSYZnYYpm+SCbU/nuOZW/dH0V+30JKPTMLtiqg4ouVu/CV+yiZOMTsMUl1QX0Nwb9uDE67VoktFpmLKMKgJad8MeXPl6FUwyOg1TkNHyf4XV3LNrzlIzyZUn6vOyhNa+A115AX/9QsmPM2uSVsNMvKjTFgZ0+fJOX9WJwy769/C5w/Z5WaZYFdCF65lyMdcff/UkrYYpuNjfLAnoucso+63Jw4nKJmk1TOVV1/1Xxorpzx1z0ddin2EqfxW0JKCnF7Duki6fq3KSVsOUnavih+iCL4if53ruRJWTtBrm8iRTeFI9ER/nICIgIgIiIiAiAiIiICICIiIgIgIiIiAiAiJisfDYJKPTMBYLz+izyzc6DWOx8LA+u3yj0zAWC4/ps8s3Og1jsfCYPrt8o9MwFgtnnsVi4QoWC49N0moYi4VFh7VYaLHw/PEtFk48/lMWC29wGIuFa49psXAii4W3OYzFwjPn6rDL12oYi4V05+McRAREREBEBEREQEQERERARAREREBEBEREQEQsFh6bZHQaxmLhGX12+UanYSwWHtZnl290GsZi4TF9dvlGp2EsFh7TZ5dvdBrGYuHMs1gsXMFi4bFJWg1jsbDosBYLLRaeP77FwonHf8pi4Q0OY7Fw7TEtFk5ksfA2h7FYeOZcHXb5Wg1jsZDufJyDiICICIiIgIgIiIiAiAiIiICICIiIgIgIiIiAiAiIiICICIiIgIgIiIiAiAiIiICICIiIgIgIiIiAiAiIiICICIiIgIgIiMgPHAU2IfhyeYwAAAAASUVORK5CYII=">
-<style>
-:root{color-scheme:light dark;--bg:#eef3f2;--ink:#10272e;--sea:#0d3b4a;--foam:#fff;--lamp:#f2b441}
-@media(prefers-color-scheme:dark){:root{--bg:#0b1d24;--ink:#dce8e8;--foam:#12303a}}
-*{box-sizing:border-box}
-body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.6 Georgia,"Noto Serif Bengali",serif;padding-bottom:110px}
-header{background:var(--sea);color:#fff;padding:calc(16px + env(safe-area-inset-top)) 16px 16px;display:flex;flex-wrap:wrap;gap:8px 16px;align-items:center}
-header p,header h1{width:100%;margin:0;line-height:1.3}
-select,button{font:inherit;padding:6px 10px;border-radius:6px}
-main{max-width:65ch;margin:auto;padding:12px}
-.line{padding:8px 12px;border-left:4px solid transparent;cursor:pointer}
-.line.on{background:var(--foam);border-color:var(--lamp)}
-.line.stage{font-style:italic}
-.line.cue{font:13px/1.5 system-ui,sans-serif;opacity:.7}
-.bn{display:block;opacity:.85}
-.who{font-weight:bold}
-body[data-mode=en] .bn,body[data-mode=bn] .en{display:none}
-nav{position:fixed;bottom:0;left:0;right:0;display:flex;gap:12px;justify-content:center;background:var(--sea);padding:14px 14px calc(14px + env(safe-area-inset-bottom))}
-nav button{min-width:90px;border:0}
-#play{background:var(--lamp);color:#10272e;font-weight:bold}
-</style>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Riders to the Sea — Audiobook & Study Player</title>
+  <style>
+    :root {
+      --bg: #0b131a;
+      --panel: #121f2b;
+      --accent: #4fa3d1;
+      --gold: #e6c36a;
+      --text: #e8eef2;
+      --muted: #9bb0c1;
+      --border: #223649;
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      font-family: "Georgia", "Times New Roman", serif;
+      background: radial-gradient(circle at top, #152838 0%, #080e14 100%);
+      color: var(--text);
+      min-height: 100vh;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      padding: 24px 16px;
+    }
+    header {
+      text-align: center;
+      max-width: 860px;
+      margin-bottom: 18px;
+    }
+    h1 {
+      margin: 0;
+      font-size: 2rem;
+      letter-spacing: 1px;
+      color: var(--gold);
+      text-shadow: 0 2px 12px rgba(0,0,0,0.6);
+    }
+    .subtitle {
+      color: var(--muted);
+      font-style: italic;
+      margin-top: 6px;
+      font-size: 1rem;
+    }
+    .main-container {
+      width: 100%;
+      max-width: 920px;
+      background: rgba(18, 31, 43, 0.92);
+      border: 1px solid var(--border);
+      border-radius: 16px;
+      box-shadow: 0 12px 40px rgba(0,0,0,0.65);
+      overflow: hidden;
+      display: flex;
+      flex-direction: column;
+    }
+    .controls {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 10px;
+      align-items: center;
+      justify-content: center;
+      padding: 16px;
+      background: rgba(9, 17, 24, 0.9);
+      border-bottom: 1px solid var(--border);
+    }
+    button {
+      background: var(--accent);
+      color: #061017;
+      border: none;
+      padding: 10px 18px;
+      border-radius: 8px;
+      font-weight: bold;
+      cursor: pointer;
+      font-size: 0.95rem;
+      transition: transform 0.1s, opacity 0.2s;
+    }
+    button:hover:not(:disabled) { opacity: 0.9; transform: translateY(-1px); }
+    button:disabled { opacity: 0.45; cursor: not-allowed; }
+    button.secondary {
+      background: #233a4e;
+      color: var(--text);
+      border: 1px solid #36536d;
+    }
+    .control-group {
+      display: flex;
+      align-items: center;
+      gap: 6px;
+      font-size: 0.85rem;
+      color: var(--muted);
+    }
+    input[type="range"] { accent-color: var(--accent); }
+    .progress-wrap {
+      width: 100%;
+      height: 6px;
+      background: #1b2c3b;
+      position: relative;
+    }
+    #progressBar {
+      height: 100%;
+      width: 0%;
+      background: linear-gradient(90deg, var(--accent), var(--gold));
+      transition: width 0.3s;
+    }
+    .display-area {
+      display: grid;
+      grid-template-columns: 1.2fr 0.8fr;
+      min-height: 360px;
+    }
+    @media (max-width: 760px) {
+      .display-area { grid-template-columns: 1fr; }
+    }
+    .script-pane {
+      padding: 20px;
+      border-right: 1px solid var(--border);
+      overflow-y: auto;
+      max-height: 460px;
+    }
+    .side-pane {
+      padding: 20px;
+      background: rgba(10, 19, 27, 0.7);
+      overflow-y: auto;
+      max-height: 460px;
+    }
+    .page-badge {
+      display: inline-block;
+      background: #1d3244;
+      color: var(--gold);
+      padding: 2px 10px;
+      border-radius: 20px;
+      font-size: 0.78rem;
+      margin-bottom: 8px;
+      font-family: sans-serif;
+    }
+    .speaker {
+      font-family: sans-serif;
+      font-weight: 700;
+      font-size: 0.85rem;
+      text-transform: uppercase;
+      letter-spacing: 0.8px;
+      color: var(--accent);
+      margin-top: 12px;
+    }
+    .line-en {
+      font-size: 1.05rem;
+      line-height: 1.55;
+      margin: 4px 0;
+      color: #f3f7fa;
+    }
+    .line-bn {
+      font-size: 0.95rem;
+      line-height: 1.5;
+      color: #b9cde0;
+      margin: 2px 0 10px;
+      padding-left: 10px;
+      border-left: 2px solid #2b4962;
+    }
+    .sfx-tag {
+      font-family: sans-serif;
+      font-size: 0.82rem;
+      color: var(--gold);
+      background: rgba(230, 195, 106, 0.1);
+      border-left: 3px solid var(--gold);
+      padding: 6px 10px;
+      margin: 8px 0;
+      border-radius: 4px;
+    }
+    .active-line {
+      background: rgba(79, 163, 209, 0.15);
+      border-radius: 6px;
+      padding: 4px 8px;
+    }
+    .side-pane h3 {
+      margin-top: 0;
+      color: var(--gold);
+      font-size: 1.05rem;
+      border-bottom: 1px solid var(--border);
+      padding-bottom: 6px;
+      font-family: sans-serif;
+    }
+    .status {
+      font-family: sans-serif;
+      font-size: 0.85rem;
+      color: var(--muted);
+      text-align: center;
+      padding: 8px;
+      background: #0d1720;
+    }
+  </style>
 </head>
 <body>
+
 <header>
-  <p>Bidyut’s Tutorial</p>
-  <h1>Riders to the Sea</h1>
-  <label>Language
-    <select id="mode"><option value="both">English, then বাংলা</option><option value="en">English only</option><option value="bn">বাংলা only</option></select>
-  </label>
-  <label>Page <select id="page"></select></label>
-  <label>Speed <input id="rate" type="range" min="0.6" max="1.4" step="0.1" value="0.9"></label>
-  <button id="load" type="button" hidden>Choose script file</button>
-  <label class="check"><input id="sfx" type="checkbox" checked> Sound effects</label>
+  <h1>RIDERS TO THE SEA</h1>
+  <div class="subtitle">John Millington Synge · Audiobook with Bengali Translation &amp; HS 4th Sem Glossary</div>
 </header>
-<main id="text">
-  <p id="status">Loading the script…</p>
-  <input id="file" type="file" accept=".md,.txt" hidden>
-</main>
-<nav>
-  <button id="prev">Back</button>
-  <button id="play">Play</button>
-  <button id="next">Next</button>
-</nav>
-<!-- The script text: edit it between the next two tags. -->
-<script type="text/markdown" id="script">
-# Riders to the Sea: Audiobook Script with Sound Effects
 
-John Millington Synge · A Play in One Act · Pages 141–155
+<div class="main-container">
+  <div class="controls">
+    <button id="btnPlay">▶ Start Audiobook</button>
+    <button id="btnPause" class="secondary" disabled>⏸ Pause</button>
+    <button id="btnPrev" class="secondary">⏮ Prev</button>
+    <button id="btnNext" class="secondary">Next ⏭</button>
+    <div class="control-group">
+      <label for="speed">Speed:</label>
+      <input type="range" id="speed" min="0.6" max="1.4" step="0.1" value="0.95" />
+      <span id="speedVal">0.95x</span>
+    </div>
+    <div class="control-group">
+      <label for="sfxVol">SFX Vol:</label>
+      <input type="range" id="sfxVol" min="0" max="1" step="0.1" value="0.5" />
+    </div>
+  </div>
+
+  <div class="progress-wrap">
+    <div id="progressBar"></div>
+  </div>
+
+  <div class="display-area">
+    <div class="script-pane" id="scriptPane"></div>
+    <div class="side-pane" id="sidePane">
+      <h3>🎙️ Now Playing</h3>
+      <div id="nowPlaying" style="font-size:0.95rem; line-height:1.5; margin-bottom:16px; color:#d8e6f2;">
+        Press <strong>Start Audiobook</strong> to begin the dramatic narration from Page 141 to 155.
+      </div>
+      <h3>📚 Quick Glossary (HS 4th Sem)</h3>
+      <ul style="padding-left:18px; font-size:0.9rem; line-height:1.6; color:#b9cde0;">
+        <li><strong>Fatalism</strong> — নিয়তিবাদ</li>
+        <li><strong>Destitute</strong> — নিঃসঙ্গ / নিরাশ্রয়</li>
+        <li><strong>Querulously</strong> — খিটখিটে স্বরে</li>
+        <li><strong>Turf-loft</strong> — পিটের ভাঁড়ার</li>
+        <li><strong>Halter</strong> — ঘোড়ার লাগাম/দড়ি</li>
+        <li><strong>Jobber</strong> — পশু ব্যবসায়ী</li>
+        <li><strong>Kelp</strong> — সামুদ্রিক আগাছা</li>
+        <li><strong>Keening</strong> — বিলাপ করা</li>
+        <li><strong>Poteen</strong> — আইরিশ মদ</li>
+        <li><strong>Curagh</strong> — ঐতিহ্যবাহী নৌকা</li>
+        <li><strong>Samhain</strong> — ১ নভেম্বর, মৃতদের দিন</li>
+        <li><strong>Hooker</strong> — হুকার পালতোলা নৌকা</li>
+        <li><strong>Surf</strong> — ফেনিল ঢেউ</li>
+      </ul>
+    </div>
+  </div>
+
+  <div class="status" id="statusBar">Ready. Click "Start Audiobook" to listen.</div>
+</div>
 
-## Page 141
-
-**\[MUSIC: soft Irish flute fades in over distant waves\]**
-
-**NARRATOR:** Riders to the Sea, by John Millington Synge. A play in one act.
-
-**NARRATOR:** About the Dramatist. John Millington Synge (1871-1909) was a pioneering Irish dramatist and poet whose work significantly contributed to the Irish Literary Revival. Synge is renowned for his vivid portrayals of rural Irish life, often drawing on local dialects, folklore, and the stark realities of island existence. His plays, characterized by lyrical dialogue and a deep empathy for his characters, explore themes of myth, tradition, and the sometimes tragic interplay between humanity and nature. Synge’s innovative dramatic style, which blended naturalism with poetic symbolism, paved the way for a more authentic representation of Irish cultural identity on the stage.
-
-**\[SFX: page turn; short flute note\]**
-
-**NARRATOR:** About the Drama. Riders to the Sea is one of Synge’s most celebrated one-act plays. Set on a remote Aran Islands backdrop, the play centers on the relentless struggle of an Irish family against the overwhelming force of the sea. The narrative focuses on the grief and resignation of the women, particularly the elderly mother, who has already lost many of her sons to the treacherous waves. Through its stark, poetic language and atmospheric intensity, the play explores themes of fatalism, the indomitable power of nature, and the enduring human spirit in the face of inevitable loss.
-
-**\[SFX: one heavy wave crashes\]**
-
-## Page 142
-
-**NARRATOR:** Persons. Maurya, an old woman. Bartley, her son. Cathleen, her daughter. Nora, a younger daughter. Men and women.
-
-**\[SFX: turf fire crackles; dough being kneaded; spinning wheel starts\]**
-
-**NARRATOR:** *An Island of the West of Ireland. Cottage kitchen, with nets, oil-skins, spinning wheel, some new boards standing by the wall. Cathleen, a girl of about twenty, finishes kneading cake, and puts it down in the pot-oven by the fire; then wipes her hands, and begins to spin at the wheel. Nora, a young girl, puts her head in at the door.*
-
-**\[SFX: door creaks softly\]**
-
-**NORA:** *(in a low voice)* Where is she?
-
-**CATHLEEN:** She’s lying down, God help her, and may be sleeping, if she’s able.
-
-**\[SFX: light footsteps\]**
-
-*Nora comes in softly, and takes a bundle from under her shawl.*
-
-**\[SFX: wheel whirs faster\]**
-
-**CATHLEEN:** *(spinning the wheel rapidly)* What is it you have?
-
-**NORA:** The young priest is after bringing them. It’s a shirt and a plain stocking were got off a drowned man in Donegal.
-
-**\[SFX: wheel stops suddenly; silence\]**
-
-*Cathleen stops her wheel with a sudden movement, and leans out to listen.*
-
-**NORA:** We’re to find out if it’s Michael’s they are, some time herself will be down looking by the sea.
-
-**CATHLEEN:** How would they be Michael’s, Nora. How would he go the length of that way to the far north?
-
-**NORA:** The young priest says he’s known the like of it. “If it’s Michael’s they are,” says he, “you can tell herself he’s got a clean burial
-
-## Page 143
-
-by the grace of God, and if they’re not his, let no one say a word about them, for she’ll be getting her death,” says he, “with crying and lamenting.”
-
-**\[SFX: wind gust; door bangs open\]**
-
-*The door which Nora half closed is blown open by a gust of wind.*
-
-**CATHLEEN:** *(looking out anxiously)* Did you ask him would he stop Bartley going this day with the horses to the Galway fair?
-
-**NORA:** “I won’t stop him,” says he, “but let you not be afraid. Herself does be saying prayers half through the night, and the Almighty God won’t leave her destitute,” says he, “with no son living.”
-
-**CATHLEEN:** Is the sea bad by the white rocks, Nora?
-
-**\[SFX: sea roar swells\]**
-
-**NORA:** Middling bad, God help us. There’s a great roaring in the west, and it’s worse it’ll be getting when the tide’s turned to the wind. *(She goes over to the table with the bundle.)* Shall I open it now?
-
-**CATHLEEN:** May be she’d wake up on us, and come in before we’d done. *(Coming to the table.)* It’s a long time we’ll be, and the two of us crying.
-
-**\[SFX: bed creaks behind a door\]**
-
-**NORA:** *(goes to the inner door and listens)* She’s moving about on the bed. She’ll be coming in a minute.
-
-**CATHLEEN:** Give me the ladder, and I’ll put them up in the turf-loft, the way she won’t know of them at all, and maybe when the tide turns she’ll be going down to see would he be floating from the east.
-
-## Page 144
-
-**\[SFX: wooden ladder knocks; steps creak; inner door opens\]**
-
-*They put the ladder against the gable of the chimney; Cathleen goes up a few steps and hides the bundle in the turf-loft. Maurya comes from the inner room.*
-
-**MAURYA:** *(looking up at Cathleen and speaking querulously)* Isn’t it turf enough you have for this day and evening?
-
-**\[SFX: turf blocks thud on the floor\]**
-
-**CATHLEEN:** There’s a cake baking at the fire for a short space. *(Throwing down the turf)* and Bartley will want it when the tide turns if he goes to Connemara.
-
-*Nora picks up the turf and puts it round the pot-oven.*
-
-**MAURYA:** *(sitting down on a stool at the fire)* He won’t go this day with the wind rising from the south and west. He won’t go this day, for the young priest will stop him surely.
-
-**NORA:** He’ll not stop him, mother, and I heard Eamon Simon and Stephen Pheety and Colum Shawn saying he would go.
-
-**MAURYA:** Where is he itself?
-
-**NORA:** He went down to see would there be another boat sailing in the week, and I’m thinking it won’t be long till he’s here now, for the tide’s turning at the green head, and the hooker’s tacking from the east.
-
-**\[SFX: boots on stones, coming closer\]**
-
-**CATHLEEN:** I hear some one passing the big stones.
-
-**NORA:** *(looking out)* He’s coming now, and he’s in a hurry.
-
-**\[SFX: door opens\]**
-
-**BARTLEY:** *(comes in and looks round the room, speaking sadly and quietly)* Where is the bit of new rope, Cathleen, was bought in Connemara?
-
-**CATHLEEN:** *(coming down)* Give it to him, Nora; it’s on a nail by the white boards. I hung it up this morning, for the pig with the black feet was eating it.
-
-**NORA:** *(giving him a rope)* Is that it, Bartley?
-
-## Page 145
-
-**MAURYA:** You’d do right to leave that rope, Bartley, hanging by the boards.
-
-**\[SFX: rope pulled from a nail\]**
-
-*Bartley takes the rope.*
-
-**MAURYA:** It will be wanting in this place, I’m telling you, if Michael is washed up tomorrow morning, or the next morning, or any morning in the week, for it’s a deep grave we’ll make him by the grace of God.
-
-**BARTLEY:** *(beginning to work with the rope)* I’ve no halter the way I can ride down on the mare, and I must go now quickly. This is the one boat going for two weeks or beyond it, and the fair will be a good fair for horses I heard them saying below.
-
-**MAURYA:** It’s a hard thing they’ll be saying below if the body is washed up and there’s no man in it to make the coffin, and I after giving a big price for the finest white boards you’d find in Connemara.
-
-*She looks round at the boards.*
-
-**BARTLEY:** How would it be washed up, and we after looking each day for nine days, and a strong wind blowing a while back from the west and south?
-
-**\[MUSIC: low, uneasy drone\]**
-
-**MAURYA:** If it wasn’t found itself, that wind is raising the sea, and there was a star up against the moon, and it rising in the night. If it was a hundred horses, or a thousand horses you had itself, what is the price of a thousand horses against a son where there is one son only?
-
-**BARTLEY:** *(working at the halter, to Cathleen)* Let you go down each day, and see the sheep aren’t jumping in on the rye, and if the jobber comes you can sell the pig with the black feet if there is a good price going.
-
-**MAURYA:** How would the like of her get a good price for a pig?
-
-## Page 146
-
-**BARTLEY:** *(to Cathleen)* If the west wind holds with the last bit of the moon let you and Nora get up weed enough for another cock for the kelp. It’s hard set we’ll be from this day with no one in it but one man to work.
-
-**MAURYA:** It’s hard set we’ll be surely the day you’re drowned with the rest. What way will I live and the girls with me, and I an old woman looking for the grave?
-
-**\[SFX: cloth rustles\]**
-
-*Bartley lays down the halter, takes off his old coat, and puts on a newer one of the same flannel.*
-
-**BARTLEY:** *(to Nora)* Is she coming to the pier?
-
-**NORA:** *(looking out)* She’s passing the green head and letting fall her sails.
-
-**\[SFX: coins clink\]**
-
-**BARTLEY:** *(getting his purse and tobacco)* I’ll have half an hour to go down, and you’ll see me coming again in two days, or in three days, or maybe in four days if the wind is bad.
-
-**MAURYA:** *(turning round to the fire, and putting her shawl over her head)* Isn’t it a hard and cruel man won’t hear a word from an old woman, and she holding him from the sea?
-
-**CATHLEEN:** It’s the life of a young man to be going on the sea, and who would listen to an old woman with one thing and she saying it over?
-
-**BARTLEY:** *(taking the halter)* I must go now quickly. I’ll ride down on the red mare, and the gray pony’ll run behind me... The blessing of God on you.
-
-**\[SFX: door shuts; hooves fade away\]**
-
-*He goes out.*
-
-**\[MUSIC: one mournful string note\]**
-
-**MAURYA:** *(crying out as he is in the door)* He’s gone now, God spare us, and we’ll not see him again. He’s gone now, and when the black night is falling I’ll have no son left me in the world.
-
-## Page 147
-
-**CATHLEEN:** Why wouldn’t you give him your blessing and he looking round in the door? Isn’t it sorrow enough is on everyone in this house without your sending him out with an unlucky word behind him, and a hard word in his ear?
-
-**\[SFX: metal tongs scrape the fire\]**
-
-*Maurya takes up the tongs and begins raking the fire aimlessly without looking round.*
-
-**NORA:** *(turning towards her)* You’re taking away the turf from the cake.
-
-**CATHLEEN:** *(crying out)* The Son of God forgive us, Nora, we’re after forgetting his bit of bread. *(She comes over to the fire.)*
-
-**NORA:** And it’s destroyed he’ll be going till dark night, and he after eating nothing since the sun went up.
-
-**\[SFX: iron pot lid lifts\]**
-
-**CATHLEEN:** *(turning the cake out of the oven)* It’s destroyed he’ll be surely. There’s no sense left on any person in a house where an old woman will be talking for ever.
-
-*Maurya sways herself on her stool.*
-
-**\[SFX: knife through crust; cloth folding\]**
-
-**CATHLEEN:** *(cutting off some of the bread and rolling it in a cloth; to Maurya)* Let you go down now to the spring well and give him this and he passing. You’ll see him then and the dark word will be broken, and you can say “God speed you,” the way he’ll be easy in his mind.
-
-**MAURYA:** *(taking the bread)* I will be in it as soon as himself?
-
-**CATHLEEN:** If you go now quickly.
-
-**MAURYA:** *(standing up unsteadily)* It’s hard set I am to walk.
-
-**CATHLEEN:** *(looking at her anxiously)* Give her the stick, Nora, or maybe she’ll slip on the big stones.
-
-## Page 148
-
-**NORA:** What stick?
-
-**CATHLEEN:** The stick Michael brought from Connemara.
-
-**MAURYA:** *(taking a stick Nora gives her)* In the big world the old people do be leaving things after them for their sons and children, but in this place it is the young men do be leaving things behind for them that do be old.
-
-**\[SFX: stick taps; slow steps; door closes\]**
-
-*She goes out slowly. Nora goes over to the ladder.*
-
-**CATHLEEN:** Wait, Nora, maybe she’d turn back quickly. She’s that sorry, God help her, you wouldn’t know the thing she’d do.
-
-**NORA:** Is she gone round by the bush?
-
-**CATHLEEN:** *(looking out)* She’s gone now. Throw it down quickly, for the Lord knows when she’ll be out of it again.
-
-**\[SFX: ladder creaks; bundle drops softly\]**
-
-**NORA:** *(getting the bundle from the loft)* The young priest said he’d be passing tomorrow, and we might go down and speak to him below if it’s Michael’s they are surely.
-
-**CATHLEEN:** *(taking the bundle)* Did he say what way they were found?
-
-**NORA:** *(coming down)* “There were two men,” says he, “and they rowing round with poteen before the cocks crowed, and the oar of one of them caught the body, and they passing the black cliffs of the north.”
-
-**CATHLEEN:** *(trying to open the bundle)* Give me a knife, Nora, the string’s perished with the salt water, and there’s a black knot on it you wouldn’t loosen in a week.
-
-**NORA:** *(giving her a knife)* I’ve heard tell it was a long way to Donegal.
-
-**\[SFX: knife saws wet cord; snap\]**
-
-**CATHLEEN:** *(cutting the string)* It is surely. There was a man in here a while ago-the man sold us that knife-and he said if you set off walking from the rocks beyond, it would be in seven days you’d be in Donegal.
-
-## Page 149
-
-**NORA:** And what time would a man take, and he floating?
-
-**\[SFX: damp cloth unfolds\]**
-
-*Cathleen opens the bundle and takes out a bit of a stocking. They look at them eagerly.*
-
-**CATHLEEN:** *(in a low voice)* The Lord spare us, Nora! isn’t it a queer hard thing to say if it’s his they are surely?
-
-**NORA:** I’ll get his shirt off the hook the way we can put the one flannel on the other *(she looks through some clothes hanging in the corner)*. It’s not with them, Cathleen, and where will it be?
-
-**CATHLEEN:** I’m thinking Bartley put it on him in the morning, for his own shirt was heavy with the salt in it *(pointing to the corner)*. There’s a bit of a sleeve was of the same stuff. Give me that and it will do.
-
-*Nora brings it to her and they compare the flannel.*
-
-**CATHLEEN:** It’s the same stuff, Nora; but if it is itself, aren’t there great rolls of it in the shops of Galway, and isn’t it many another man may have a shirt of it as well as Michael himself?
-
-**NORA:** *(who has taken up the stocking and counted the stitches, crying out)* It’s Michael, Cathleen, it’s Michael; God spare his soul, and what will herself say when she hears this story, and Bartley on the sea?
-
-**\[MUSIC: sharp string swell, then silence\]**
-
-**CATHLEEN:** *(taking the stocking)* It’s a plain stocking.
-
-**NORA:** It’s the second one of the third pair I knitted, and I put up three score stitches, and I dropped four of them.
-
-**CATHLEEN:** *(counts the stitches)* It’s that number is in it *(crying out)*. Ah, Nora, isn’t it a bitter thing to think of him floating that way to the far north, and no one to keen him but the black hags that do be flying on the sea?
-
-## Page 150
-
-**NORA:** *(swinging herself round, and throwing out her arms on the clothes)* And isn’t it a pitiful thing when there is nothing left of a man who was a great rower and fisher, but a bit of an old shirt and a plain stocking?
-
-**\[SFX: faint steps and stick tapping\]**
-
-**CATHLEEN:** *(after an instant)* Tell me is herself coming, Nora? I hear a little sound on the path.
-
-**NORA:** *(looking out)* She is, Cathleen. She’s coming up to the door.
-
-**CATHLEEN:** Put these things away before she’ll come in. Maybe it’s easier she’ll be after giving her blessing to Bartley, and we won’t let on we’ve heard anything the time he’s on the sea.
-
-**NORA:** *(helping Cathleen to close the bundle)* We’ll put them here in the corner.
-
-**\[SFX: hurried rustling; spinning wheel resumes\]**
-
-*They put them into a hole in the chimney corner. Cathleen goes back to the spinning-wheel.*
-
-**NORA:** Will she see it was crying I was?
-
-**CATHLEEN:** Keep your back to the door the way the light’ll not be on you.
-
-**\[SFX: door opens slowly; slow steps\]**
-
-*Nora sits down at the chimney corner, with her back to the door. Maurya comes in very slowly, without looking at the girls, and goes over to her stool at the other side of the fire. The cloth with the bread is still in her hand. The girls look at each other, and Nora points to the bundle of bread.*
-
-**CATHLEEN:** *(after spinning for a moment)* You didn’t give him his bit of bread?
-
-**\[SFX: a woman keens softly\]**
-
-*Maurya begins to keen softly, without turning round.*
-
-**CATHLEEN:** Did you see him riding down?
-
-*Maurya goes on keening.*
-
-**CATHLEEN:** *(a little impatiently)* God forgive you; isn’t it a better thing to raise your voice and tell what you seen, than to be making lamentation for a thing that’s done? Did you see Bartley, I’m saying to you?
-
-## Page 151
-
-**MAURYA:** *(with a weak voice)* My heart’s broken from this day.
-
-**CATHLEEN:** *(as before)* Did you see Bartley?
-
-**MAURYA:** I seen the fearfulest thing.
-
-**CATHLEEN:** *(leaves her wheel and looks out)* God forgive you; he’s riding the mare now over the green head, and the gray pony behind him.
-
-**\[SFX: wheel stops; wind drops\]**
-
-**MAURYA:** *(starts, so that her shawl falls back from her head and shows her white tossed hair; with a frightened voice)* The gray pony behind him ...
-
-**CATHLEEN:** *(coming to the fire)* What is it ails you, at all?
-
-**MAURYA:** *(speaking very slowly)* I’ve seen the fearfulest thing any person has seen, since the day Bride Dara seen the dead man with the child in his arms.
-
-**CATHLEEN AND NORA:** Uah.
-
-*They crouch down in front of the old woman at the fire.*
-
-**NORA:** Tell us what it is you seen.
-
-**\[SFX: trickling water; echoing hooves\]**
-
-**MAURYA:** I went down to the spring well, and I stood there saying a prayer to myself. Then Bartley came along, and he riding on the red mare with the gray pony behind him *(she puts up her hands, as if to hide something from her eyes)*. The Son of God spare us, Nora!
-
-**CATHLEEN:** What is it you seen?
-
-**MAURYA:** I seen Michael himself.
-
-**\[MUSIC: eerie high tone\]**
-
-**CATHLEEN:** *(speaking softly)* You did not, mother; it wasn’t Michael you seen, for his body is after being found in the far north, and he’s got a clean burial by the grace of God.
-
-**MAURYA:** *(a little defiantly)* I’m after seeing him this day, and he riding and galloping. Bartley came first on the red mare; and I tried to say “God speed you,” but something choked the words in my throat. He went by quickly; and “the blessing of God on
-
-## Page 152
-
-you,” says he, and I could say nothing. I looked up then, and I crying, at the gray pony, and there was Michael upon it-with fine clothes on him, and new shoes on his feet.
-
-**CATHLEEN:** *(begins to keen)* It’s destroyed we are from this day. It’s destroyed, surely.
-
-**NORA:** Didn’t the young priest say the Almighty God wouldn’t leave her destitute with no son living?
-
-**\[SFX: slow, distant bell; storm begins to build\]**
-
-**MAURYA:** *(in a low voice, but clearly)* It’s little the like of him knows of the sea.... Bartley will be lost now, and let you call in Eamon and make me a good coffin out of the white boards, for I won’t live after them. I’ve had a husband, and a husband’s father, and six sons in this house-six fine men, though it was a hard birth I had with every one of them and they coming to the world-and some of them were found and some of them were not found, but they’re gone now the lot of them... There were Stephen, and Shawn, were lost in the great wind, and found after in the Bay of Gregory of the Golden Mouth, and carried up the two of them on the one plank, and in by that door.
-
-*She pauses for a moment, the girls start as if they heard something through the door that is half open behind them.*
-
-**\[SFX: faint cry from far off\]**
-
-**NORA:** *(in a whisper)* Did you hear that, Cathleen? Did you hear a noise in the north-east?
-
-**CATHLEEN:** *(in a whisper)* There’s some one after crying out by the seashore.
-
-**MAURYA:** *(continues without hearing anything)* There was Sheamus and his father, and his own father again, were lost in a dark night, and not a stick or sign was seen of them when the sun went up. There was Patch after was drowned out of a curagh that turned over. I was sitting here with Bartley, and he a baby, lying on my two knees, and I seen two women, and three women,
-
-## Page 153
-
-and four women coming in, and they crossing themselves, and not saying a word. I looked out then, and there were men coming after them, and they holding a thing in the half of a red sail, and water dripping out of it-it was a dry day, Nora-and leaving a track to the door.
-
-**\[SFX: door opens softly; shuffling feet\]**
-
-*She pauses again with her hand stretched out towards the door. It opens softly and old women begin to come in, crossing themselves on the threshold, and kneeling down in front of the stage with red petticoats over their heads.*
-
-**MAURYA:** *(half in a dream, to Cathleen)* Is it Patch, or Michael, or what is it at all?
-
-**CATHLEEN:** Michael is after being found in the far north, and when he is found there how could he be here in this place?
-
-**MAURYA:** There does be a power of young men floating round in the sea, and what way would they know if it was Michael they had, or another man like him, for when a man is nine days in the sea, and the wind blowing, it’s hard set his own mother would be to say what man was in it.
-
-**CATHLEEN:** It’s Michael, God spare him, for they’re after sending us a bit of his clothes from the far north.
-
-*She reaches out and hands Maurya the clothes that belonged to Michael. Maurya stands up slowly, and takes them into her hands. Nora looks out.*
-
-**\[SFX: dripping water; heavy boots outside\]**
-
-**NORA:** They’re carrying a thing among them and there’s water dripping out of it and leaving a track by the big stones.
-
-**CATHLEEN:** *(in a whisper to the women who have come in)* Is it Bartley it is?
-
-**ONE OF THE WOMEN:** It is surely. God rest his soul.
-
-**\[SFX: table dragged; plank set down\]**
-
-*Two younger women come in and pull out the table. Then men carry in the body of Bartley, laid on a plank, with a bit of a sail over it, and lay it on the table.*
-
-**CATHLEEN:** *(to the women, as they are doing so)* What way was he drowned?
-
-**ONE OF THE WOMEN:** The gray pony knocked him into the sea, and he was washed out where there is a great surf on the white rocks.
-
-## Page 154
-
-**\[SFX: low group keening\]**
-
-*Maurya has gone over and knelt down at the head of the table. The women are keening softly and swaying themselves with a slow movement. Cathleen and Nora kneel at the other end of the table. The men kneel near the door.*
-
-**\[SFX: keening fades; sea grows calm\]**
-
-**MAURYA:** *(raising her head and speaking as if she did not see the people around her)* They’re all gone now, and there isn’t anything more the sea can do to me.... I’ll have no call now to be up crying and praying when the wind breaks from the south, and you can hear the surf is in the east, and the surf is in the west, making a great stir with the two noises, and they hitting one on the other. I’ll have no call now to be going down and getting Holy Water in the dark nights after Samhain, and I won’t care what way the sea is when the other women will be keening. *(To Nora.)* Give me the Holy Water, Nora, there’s a small sup still on the dresser. *(Nora gives it to her.)*
-
-**\[SFX: a few drops of water\]**
-
-**MAURYA:** *(drops Michael’s clothes across Bartley’s feet, and sprinkles the Holy Water over him)* It isn’t that I haven’t prayed for you, Bartley, to the Almighty God. It isn’t that I haven’t said prayers in the dark night till you wouldn’t know what I’d be saying; but it’s a great rest I’ll have now, and it’s time surely. It’s a great rest I’ll have now, and great sleeping in the long nights after Samhain, if it’s only a bit of wet flour we do have to eat, and maybe a fish that would be stinking.
-
-*She kneels down again, crossing herself, and saying prayers under her breath.*
-
-**CATHLEEN:** *(to an old man)* Maybe yourself and Eamon would make a coffin when the sun rises. We have fine white boards herself bought, God help her, thinking Michael would be found, and I have a new cake you can eat while you’ll be working.
-
-## Page 155
-
-**\[SFX: wooden boards shift\]**
-
-**THE OLD MAN:** *(looking at the boards)* Are there nails with them?
-
-**CATHLEEN:** There are not, Colum; we didn’t think of the nails.
-
-**ANOTHER MAN:** It’s a great wonder she wouldn’t think of the nails, and all the coffins she’s seen made already.
-
-**CATHLEEN:** It’s getting old she is, and broken.
-
-*Maurya stands up again very slowly and spreads out the pieces of Michael’s clothes beside the body, sprinkling them with the last of the Holy Water.*
-
-**NORA:** *(in a whisper to Cathleen)* She’s quiet now and easy; but the day Michael was drowned you could hear her crying out from this to the spring well. It’s fonder she was of Michael, and would any one have thought that?
-
-**CATHLEEN:** *(slowly and clearly)* An old woman will be soon tired with anything she will do, and isn’t it nine days herself is after crying and keening, and making great sorrow in the house?
-
-**\[SFX: cup placed firmly on wood\]**
-
-**MAURYA:** *(puts the empty cup mouth downwards on the table, and lays her hands together on Bartley’s feet)* They’re all together this time, and the end is come. May the Almighty God have mercy on Bartley’s soul, and on Michael’s soul, and on the souls of Sheamus and Patch, and Stephen and Shawn *(bending her head)*; and may He have mercy on my soul, Nora, and on the soul of every one is left living in the world.
-
-**\[SFX: keening rises, then sinks away\]**
-
-*She pauses, and the keen rises a little more loudly from the women, then sinks away.*
-
-**\[MUSIC: flute theme returns very softly\]**
-
-**MAURYA:** *(continuing)* Michael has a clean burial in the far north, by the grace of the Almighty God. Bartley will have a fine coffin out of the white boards, and a deep grave surely. What more can we want than that? No man at all can be living for ever, and we must be satisfied.
-
-*She kneels down again and the curtain falls slowly.*
-
-**\[SFX: one wave; distant bell; silence\]**
-
-## বাংলা অনুবাদ (Bengali Translation)
-
-### পৃষ্ঠা ১৪১
-
-**কথক:** রাইডার্স টু দ্য সি। রচনা: জন মিলিংটন সিনজ। একটি একাঙ্ক নাটক।
-
-**কথক:** নাট্যকার পরিচিতি। জন মিলিংটন সিনজ (১৮৭১–১৯০৯) ছিলেন একজন অগ্রণী আইরিশ নাট্যকার ও কবি, যাঁর রচনা আইরিশ সাহিত্যের নবজাগরণে গুরুত্বপূর্ণ অবদান রেখেছিল। গ্রামীণ আইরিশ জীবনের প্রাণবন্ত চিত্রায়ণের জন্য সিনজ বিখ্যাত; তিনি প্রায়ই স্থানীয় উপভাষা, লোককথা এবং দ্বীপজীবনের রূঢ় বাস্তবতাকে উপাদান করেছেন। গীতিময় সংলাপ ও চরিত্রদের প্রতি গভীর সহমর্মিতায় চিহ্নিত তাঁর নাটকগুলি পুরাণ, ঐতিহ্য এবং মানুষ ও প্রকৃতির কখনও কখনও করুণ পারস্পরিক সম্পর্কের বিষয় অন্বেষণ করে। প্রকৃতিবাদ ও কাব্যিক প্রতীকবাদকে মিলিয়ে তাঁর অভিনব নাট্যরীতি মঞ্চে আইরিশ সাংস্কৃতিক পরিচয়ের আরও খাঁটি উপস্থাপনার পথ প্রশস্ত করেছিল।
-
-**কথক:** নাটক পরিচিতি। রাইডার্স টু দ্য সি সিনজের অন্যতম বিখ্যাত একাঙ্ক নাটক। দূরবর্তী আরান দ্বীপপুঞ্জের পটভূমিতে রচিত এই নাটকের কেন্দ্রে রয়েছে সমুদ্রের প্রবল শক্তির বিরুদ্ধে একটি আইরিশ পরিবারের নিরন্তর সংগ্রাম। কাহিনিতে ফুটে উঠেছে নারীদের শোক ও নিয়তির কাছে আত্মসমর্পণ, বিশেষত বৃদ্ধা মায়ের, যিনি ইতিমধ্যেই বিশ্বাসঘাতক ঢেউয়ের কাছে বহু পুত্র হারিয়েছেন। নিরাভরণ কাব্যিক ভাষা ও ঘন আবহের মধ্য দিয়ে নাটকটি নিয়তিবাদ, প্রকৃতির অদম্য শক্তি এবং অনিবার্য ক্ষতির মুখে মানুষের অটল চেতনার কথা বলে।
-
-### পৃষ্ঠা ১৪২
-
-**কথক:** চরিত্রলিপি। মরিয়া, এক বৃদ্ধা। বার্টলি, তার পুত্র। ক্যাথলিন, তার কন্যা। নোরা, তার ছোট মেয়ে। পুরুষ ও নারীগণ।
-
-*পশ্চিম আয়ারল্যান্ডের একটি দ্বীপ। কুটিরের রান্নাঘর; জাল, জলরোধী পোশাক, চরকা, দেওয়ালে হেলান দিয়ে রাখা কয়েকটি নতুন তক্তা। বছর কুড়ির মেয়ে ক্যাথলিন পিঠের ময়দা মাখা শেষ করে আগুনের পাশে পট-ওভেনে রাখে; তারপর হাত মুছে চরকায় সুতো কাটতে বসে। ছোট মেয়ে নোরা দরজা দিয়ে মাথা বাড়ায়।*
-
-**নোরা:** *(নিচু গলায়)* মা কোথায়?
-
-**ক্যাথলিন:** শুয়ে আছে, ঈশ্বর তার সহায় হোন, পারলে হয়তো ঘুমোচ্ছে।
-
-*নোরা আস্তে ঘরে ঢোকে এবং শালের নিচ থেকে একটি পুঁটলি বের করে।*
-
-**ক্যাথলিন:** *(দ্রুত চরকা ঘোরাতে ঘোরাতে)* ওটা কী তোর হাতে?
-
-**নোরা:** তরুণ যাজক এইমাত্র এগুলো দিয়ে গেলেন। ডোনেগালে জলে ডোবা এক লোকের গা থেকে পাওয়া একটা শার্ট আর একটা সাদামাটা মোজা।
-
-*ক্যাথলিন হঠাৎ চরকা থামিয়ে শোনার জন্য ঝুঁকে পড়ে।*
-
-**নোরা:** আমাদের দেখতে হবে এগুলো মাইকেলের কি না। মা তো কোনও এক সময় সমুদ্রের ধারে খুঁজতে যাবে।
-
-**ক্যাথলিন:** এগুলো মাইকেলের হবে কী করে, নোরা? সে অত দূর উত্তরে যাবে কীভাবে?
-
-**নোরা:** যাজক বলেন, এমন ঘটনা তিনি দেখেছেন। তিনি বললেন, "এগুলো যদি মাইকেলের হয়, তবে মাকে বলতে পারো, সে যথাযথ সমাধি পেয়েছে
-
-### পৃষ্ঠা ১৪৩
-
-ঈশ্বরের কৃপায়; আর যদি তার না হয়, তবে কেউ যেন এ নিয়ে একটি কথাও না বলে, কারণ কেঁদে আর বিলাপ করে সে মরেই যাবে।"
-
-*নোরার আধভেজানো দরজাটি দমকা হাওয়ায় খুলে যায়।*
-
-**ক্যাথলিন:** *(উদ্বিগ্নভাবে বাইরে তাকিয়ে)* তুই কি তাঁকে জিজ্ঞেস করেছিলি, আজ ঘোড়া নিয়ে গলওয়ের মেলায় যাওয়া থেকে তিনি বার্টলিকে আটকাবেন কি না?
-
-**নোরা:** তিনি বললেন, "আমি ওকে আটকাব না, তবে ভয় পেয়ো না। তোমাদের মা অর্ধেক রাত জেগে প্রার্থনা করেন, সর্বশক্তিমান ঈশ্বর তাঁকে একটিও জীবিত পুত্র ছাড়া নিঃস্ব করবেন না।"
-
-**ক্যাথলিন:** সাদা পাথরগুলোর কাছে সমুদ্র কি খুব উত্তাল, নোরা?
-
-**নোরা:** মোটামুটি উত্তাল, ঈশ্বর রক্ষা করুন। পশ্চিমে প্রচণ্ড গর্জন হচ্ছে, আর জোয়ার বাতাসের দিকে ঘুরলে আরও খারাপ হবে। *(পুঁটলি নিয়ে টেবিলের কাছে যায়।)* এখন খুলব?
-
-**ক্যাথলিন:** মা হয়তো জেগে উঠবে, আর আমাদের শেষ হওয়ার আগেই এসে পড়বে। *(টেবিলের কাছে এসে।)* আমাদের অনেক সময় লাগবে, দু'জনেই তো কাঁদব।
-
-**নোরা:** *(ভেতরের দরজায় গিয়ে কান পাতে)* বিছানায় নড়াচড়া করছে। এক্ষুনি এসে পড়বে।
-
-**ক্যাথলিন:** মইটা দে, আমি এগুলো টার্ফ রাখার মাচায় তুলে রাখি, যাতে মা কিছুই জানতে না পারে। জোয়ার ঘুরলে হয়তো সে দেখতে যাবে, মাইকেল পূর্ব দিক থেকে ভেসে আসছে কি না।
-
-### পৃষ্ঠা ১৪৪
-
-*তারা চিমনির দেওয়ালে মই লাগায়; ক্যাথলিন কয়েক ধাপ উঠে পুঁটলিটি মাচায় লুকিয়ে রাখে। ভেতরের ঘর থেকে মরিয়া আসে।*
-
-**মরিয়া:** *(ক্যাথলিনের দিকে তাকিয়ে খিটখিটে স্বরে)* আজকের দিন আর সন্ধের মতো টার্ফ কি তোদের নেই?
-
-**ক্যাথলিন:** আগুনে অল্প সময়ের জন্য একটা পিঠে সেঁকা হচ্ছে। *(টার্ফ নিচে ফেলে)* জোয়ার ঘুরলে বার্টলি যদি কোনেমারায় যায়, ওর এটা লাগবে।
-
-*নোরা টার্ফ কুড়িয়ে পট-ওভেনের চারপাশে রাখে।*
-
-**মরিয়া:** *(আগুনের পাশে টুলে বসে)* দক্ষিণ-পশ্চিম থেকে যা বাতাস উঠছে, আজ সে যাবে না। আজ যাবে না, যাজক নিশ্চয়ই তাকে আটকাবেন।
-
-**নোরা:** তিনি আটকাবেন না, মা। আমি ইমন সাইমন, স্টিফেন ফিটি আর কলাম শনকে বলতে শুনেছি যে সে যাবে।
-
-**মরিয়া:** সে নিজে কোথায়?
-
-**নোরা:** নিচে দেখতে গেছে এ সপ্তাহে আর কোনও নৌকা যাবে কি না। এখনই এসে পড়বে বলে মনে হয়, কারণ সবুজ অন্তরীপের কাছে জোয়ার ঘুরছে, আর পালতোলা নৌকাটা বাতাস কাটিয়ে পূর্ব দিক থেকে আসছে।
-
-**ক্যাথলিন:** বড় পাথরগুলোর পাশ দিয়ে কারও আসার শব্দ পাচ্ছি।
-
-**নোরা:** *(বাইরে তাকিয়ে)* ওই আসছে, খুব তাড়ায় আছে।
-
-**বার্টলি:** *(ঘরে ঢুকে চারদিকে তাকায়; বিষণ্ণ ও শান্ত স্বরে)* কোনেমারা থেকে কেনা সেই নতুন দড়ির টুকরোটা কোথায়, ক্যাথলিন?
-
-**ক্যাথলিন:** *(নামতে নামতে)* ওকে দিয়ে দে, নোরা; সাদা তক্তাগুলোর পাশে পেরেকে ঝুলছে। আজ সকালে তুলে রেখেছি, কালো-পা শুয়োরটা চিবোচ্ছিল।
-
-**নোরা:** *(দড়ি দিয়ে)* এটাই কি, বার্টলি?
-
-### পৃষ্ঠা ১৪৫
-
-**মরিয়া:** দড়িটা তক্তাগুলোর পাশেই ঝুলিয়ে রাখলে ভালো করবে, বার্টলি।
-
-*বার্টলি দড়িটা নেয়।*
-
-**মরিয়া:** আমি বলছি, এখানে ওটার দরকার হবে, যদি কাল সকালে, কি পরশু, কি সপ্তাহের যে কোনও সকালে মাইকেল ভেসে ওঠে; ঈশ্বরের কৃপায় আমরা তার জন্য গভীর কবর খুঁড়ব।
-
-**বার্টলি:** *(দড়ি নিয়ে কাজ শুরু করে)* ঘুড়িটায় চড়ে নিচে যাওয়ার মতো কোনও লাগাম-দড়ি আমার নেই, আর এখনই তাড়াতাড়ি যেতে হবে। দু'সপ্তাহ বা তারও বেশি সময়ে এই একটাই নৌকা যাচ্ছে, আর নিচে সবাই বলছিল ঘোড়ার মেলা ভালো জমবে।
-
-**মরিয়া:** লাশ ভেসে উঠলে আর কফিন বানানোর মতো কোনও পুরুষ না থাকলে নিচে লোকে কত কথা বলবে! অথচ কোনেমারার সেরা সাদা তক্তা আমি চড়া দামে কিনেছি।
-
-*সে ঘুরে তক্তাগুলোর দিকে তাকায়।*
-
-**বার্টলি:** সে ভেসে উঠবে কী করে? ন'দিন ধরে রোজ খুঁজছি, আর কিছুদিন আগে পশ্চিম আর দক্ষিণ থেকে জোর বাতাস বইছিল।
-
-**মরিয়া:** না-ই যদি পাওয়া যায়, ওই বাতাস তো সমুদ্রকে ফাঁপিয়ে তুলছে; রাতে চাঁদের গায়ে একটা তারাও উঠেছিল। তোমার যদি একশো ঘোড়া, হাজার ঘোড়াও থাকত, যেখানে মাত্র একটি ছেলে, সেখানে তার তুলনায় হাজার ঘোড়ার দাম কী?
-
-**বার্টলি:** *(লাগাম-দড়ি বানাতে বানাতে, ক্যাথলিনকে)* রোজ নিচে গিয়ে দেখবি ভেড়াগুলো যেন রাই-ক্ষেতে না ঢোকে, আর পশু-ব্যাপারী এলে ভালো দাম পেলে কালো-পা শুয়োরটা বেচে দিবি।
-
-**মরিয়া:** ওর মতো মেয়ে শুয়োরের ভালো দাম পাবে কী করে?
-
-### পৃষ্ঠা ১৪৬
-
-**বার্টলি:** *(ক্যাথলিনকে)* চাঁদের শেষ ক'দিন পশ্চিমা বাতাস থাকলে তুই আর নোরা কেল্পের আর একটা গাদার মতো সামুদ্রিক আগাছা তুলে রাখিস। আজ থেকে ঘরে কাজের পুরুষ মাত্র একজন, আমাদের খুব কষ্ট হবে।
-
-**মরিয়া:** কষ্ট তো নিশ্চয়ই হবে, যেদিন তুমিও অন্যদের মতো ডুবে যাবে। মেয়েদের নিয়ে আমি বাঁচব কী করে, আমি যে কবরের পথ চেয়ে থাকা এক বুড়ি!
-
-*বার্টলি দড়ি রেখে পুরোনো কোট খুলে একই ফ্লানেলের অপেক্ষাকৃত নতুন একটি কোট পরে।*
-
-**বার্টলি:** *(নোরাকে)* নৌকাটা কি ঘাটে আসছে?
-
-**নোরা:** *(বাইরে তাকিয়ে)* সবুজ অন্তরীপ পেরোচ্ছে, পাল নামাচ্ছে।
-
-**বার্টলি:** *(টাকার থলি ও তামাক নিতে নিতে)* নিচে যেতে আধ ঘণ্টা লাগবে। দু'দিন, কি তিন দিন, বাতাস খারাপ থাকলে হয়তো চার দিনে আমাকে ফিরতে দেখবে।
-
-**মরিয়া:** *(আগুনের দিকে ঘুরে মাথায় শাল টেনে)* এ কেমন কঠিন, নিষ্ঠুর মানুষ, যে বুড়ির একটা কথাও শোনে না, যখন সে তাকে সমুদ্রে যেতে বারণ করছে!
-
-**ক্যাথলিন:** সমুদ্রে যাওয়াই তো জোয়ান ছেলের জীবন; আর একই কথা বারবার বলা বুড়ির কথা কে শোনে?
-
-**বার্টলি:** *(দড়ি নিয়ে)* এখনই যেতে হবে। আমি লাল ঘুড়িটায় চড়ে যাব, ধূসর টাট্টুটা পেছনে ছুটবে... ঈশ্বরের আশীর্বাদ তোমাদের ওপর থাকুক।
-
-*সে বেরিয়ে যায়।*
-
-**মরিয়া:** *(বার্টলি দরজায় থাকতে থাকতেই কেঁদে)* চলে গেল, ঈশ্বর রক্ষা করুন, আর তাকে দেখব না। চলে গেল, কালো রাত নামলে পৃথিবীতে আমার আর কোনও ছেলে থাকবে না।
-
-### পৃষ্ঠা ১৪৭
-
-**ক্যাথলিন:** দরজা থেকে সে ফিরে তাকাল, তবু তুমি আশীর্বাদ করলে না কেন? এ বাড়ির সবার দুঃখ কি যথেষ্ট নয়, যে তুমি অলক্ষুণে কথা আর কড়া কথা শুনিয়ে তাকে পাঠালে?
-
-*মরিয়া চিমটে তুলে না তাকিয়ে অন্যমনে আগুন খোঁচাতে থাকে।*
-
-**নোরা:** *(তার দিকে ঘুরে)* তুমি পিঠের নিচ থেকে টার্ফ সরিয়ে দিচ্ছ।
-
-**ক্যাথলিন:** *(চেঁচিয়ে)* ঈশ্বরের পুত্র আমাদের ক্ষমা করুন, নোরা, আমরা ওকে রুটি দিতে ভুলে গেছি। *(আগুনের কাছে আসে।)*
-
-**নোরা:** রাত পর্যন্ত চলতে চলতে ও একেবারে কাহিল হয়ে পড়বে, সূর্য ওঠার পর থেকে কিছুই খায়নি।
-
-**ক্যাথলিন:** *(ওভেন থেকে পিঠে বের করে)* কাহিল তো হবেই। যে বাড়িতে এক বুড়ি সারাক্ষণ বকবক করে, সেখানে কারও মাথার ঠিক থাকে না।
-
-*মরিয়া টুলে বসে দুলতে থাকে।*
-
-**ক্যাথলিন:** *(খানিকটা রুটি কেটে কাপড়ে জড়িয়ে, মরিয়াকে)* তুমি এখনই ঝরনা-কুয়োর কাছে যাও, ও যাওয়ার সময় এটা ওর হাতে দাও। তাহলে ওকে দেখতে পাবে, অলক্ষুণে কথার দোষ কেটে যাবে, আর তুমি বলতে পারবে "ঈশ্বর তোমার সহায় হোন", তাতে ওর মন হালকা হবে।
-
-**মরিয়া:** *(রুটি নিয়ে)* আমি কি ওর আগে-ভাগে সেখানে পৌঁছতে পারব?
-
-**ক্যাথলিন:** এখনই তাড়াতাড়ি গেলে পারবে।
-
-**মরিয়া:** *(টলমল করে উঠে)* হাঁটতে আমার বড় কষ্ট।
-
-**ক্যাথলিন:** *(উদ্বেগে তাকিয়ে)* মাকে লাঠিটা দে, নোরা, নইলে বড় পাথরে পিছলে পড়বে।
-
-### পৃষ্ঠা ১৪৮
-
-**নোরা:** কোন লাঠি?
-
-**ক্যাথলিন:** মাইকেল কোনেমারা থেকে যেটা এনেছিল।
-
-**মরিয়া:** *(নোরার দেওয়া লাঠি নিয়ে)* বাইরের বড় দুনিয়ায় বুড়োরা ছেলেমেয়েদের জন্য জিনিস রেখে যায়, কিন্তু এখানে জোয়ানরাই বুড়োদের জন্য জিনিস রেখে যায়।
-
-*সে ধীরে বেরিয়ে যায়। নোরা মইয়ের কাছে যায়।*
-
-**ক্যাথলিন:** দাঁড়া, নোরা, মা হঠাৎ ফিরে আসতে পারে। এত শোকে আছে, ঈশ্বর তার সহায় হোন, কখন কী করে বসে বলা যায় না।
-
-**নোরা:** মা কি ঝোপটা পেরিয়ে গেছে?
-
-**ক্যাথলিন:** *(বাইরে তাকিয়ে)* এবার গেছে। তাড়াতাড়ি নামা, প্রভুই জানেন আবার কখন বেরোবে।
-
-**নোরা:** *(মাচা থেকে পুঁটলি নামিয়ে)* যাজক বলেছেন কাল এদিক দিয়ে যাবেন; এগুলো সত্যিই মাইকেলের হলে আমরা নিচে গিয়ে তাঁর সঙ্গে কথা বলতে পারি।
-
-**ক্যাথলিন:** *(পুঁটলি নিয়ে)* এগুলো কীভাবে পাওয়া গেল, বলেছেন?
-
-**নোরা:** *(নামতে নামতে)* তিনি বললেন, "দু'জন লোক মোরগ ডাকার আগে চোলাই মদ নিয়ে দাঁড় বেয়ে যাচ্ছিল। উত্তরের কালো খাড়া পাহাড় পেরোনোর সময় একজনের দাঁড় লাশে আটকে যায়।"
-
-**ক্যাথলিন:** *(পুঁটলি খোলার চেষ্টা করে)* একটা ছুরি দে, নোরা, নোনা জলে সুতলি পচে গেছে, আর এমন শক্ত গিঁট যে এক সপ্তাহেও খুলবে না।
-
-**নোরা:** *(ছুরি দিয়ে)* শুনেছি ডোনেগাল অনেক দূরের পথ।
-
-**ক্যাথলিন:** *(সুতলি কাটতে কাটতে)* তা তো বটেই। কিছুদিন আগে এক লোক এসেছিল, যে আমাদের এই ছুরিটা বেচেছিল; সে বলেছিল ওই পাথরগুলোর কাছ থেকে হাঁটা দিলে সাত দিনে ডোনেগালে পৌঁছনো যায়।
-
-### পৃষ্ঠা ১৪৯
-
-**নোরা:** আর ভেসে গেলে একজন মানুষের কত দিন লাগে?
-
-*ক্যাথলিন পুঁটলি খুলে একটি মোজা বের করে। দু'জনে আগ্রহভরে দেখে।*
-
-**ক্যাথলিন:** *(নিচু স্বরে)* প্রভু রক্ষা করুন, নোরা! এগুলো সত্যিই ওর কি না, বলা কী অদ্ভুত কঠিন!
-
-**নোরা:** হুক থেকে ওর শার্টটা নামাই, দুই ফ্লানেল মিলিয়ে দেখি। *(কোণে ঝোলানো কাপড় হাতড়ে।)* এখানে তো নেই, ক্যাথলিন, কোথায় গেল?
-
-**ক্যাথলিন:** মনে হয় বার্টলি সকালে পরে গেছে, ওর নিজের শার্ট নুনে ভারী হয়ে ছিল। *(কোণের দিকে দেখিয়ে।)* ওই একই কাপড়ের একটা হাতার টুকরো আছে, ওটা দে, তাতেই হবে।
-
-*নোরা সেটা আনে এবং তারা ফ্লানেল মিলিয়ে দেখে।*
-
-**ক্যাথলিন:** কাপড় একই, নোরা; কিন্তু হলেই বা কী, গলওয়ের দোকানে এর বড় বড় থান আছে, মাইকেলের মতো আরও কত লোকের এই কাপড়ের শার্ট থাকতে পারে।
-
-**নোরা:** *(মোজা তুলে ঘর গুনে চিৎকার করে)* এ মাইকেলের, ক্যাথলিন, মাইকেলেরই! ঈশ্বর তার আত্মার মঙ্গল করুন। বার্টলি সমুদ্রে, আর এ কথা শুনলে মা কী বলবে?
-
-**ক্যাথলিন:** *(মোজাটি নিয়ে)* এ তো সাদামাটা মোজা।
-
-**নোরা:** এ আমার বোনা তৃতীয় জোড়ার দ্বিতীয়টা; ষাটটা ঘর তুলেছিলাম, তার চারটে ফেলে দিয়েছিলাম।
-
-**ক্যাথলিন:** *(ঘর গুনে)* ঠিক সেই ক'টাই আছে। *(কেঁদে উঠে।)* আহ্, নোরা, ভাবতে কী তিক্ত লাগে, সে অমন করে দূর উত্তরে ভেসে গেছে, আর সমুদ্রের ওপর উড়ে বেড়ানো কালো ডাইনি-পাখিগুলো ছাড়া তার জন্য বিলাপ করার কেউ ছিল না!
-
-### পৃষ্ঠা ১৫০
-
-**নোরা:** *(ঘুরে কাপড়গুলোর ওপর দু'হাত ছড়িয়ে)* যে ছিল এত বড় দাঁড়ি আর জেলে, তার এক টুকরো পুরোনো শার্ট আর একটা সাদামাটা মোজা ছাড়া কিছুই রইল না, এ কী করুণ!
-
-**ক্যাথলিন:** *(একটু পরে)* বল তো, মা কি আসছে, নোরা? পথে হালকা শব্দ পাচ্ছি।
-
-**নোরা:** *(বাইরে তাকিয়ে)* হ্যাঁ, ক্যাথলিন, দরজার দিকে আসছে।
-
-**ক্যাথলিন:** মা ঢোকার আগে এগুলো সরিয়ে রাখ। বার্টলিকে আশীর্বাদ করে হয়তো তার মন হালকা হয়েছে; সে সমুদ্রে থাকতে আমরা কিছু শুনেছি, তা বুঝতে দেব না।
-
-**নোরা:** *(পুঁটলি বাঁধতে সাহায্য করে)* এই কোণে রাখি।
-
-*তারা চিমনির কোণের একটি গর্তে সেগুলো রাখে। ক্যাথলিন চরকায় ফিরে যায়।*
-
-**নোরা:** মা কি বুঝবে আমি কাঁদছিলাম?
-
-**ক্যাথলিন:** দরজার দিকে পিঠ করে বোস, যাতে মুখে আলো না পড়ে।
-
-*নোরা দরজার দিকে পিঠ করে চিমনির কোণে বসে। মরিয়া খুব ধীরে ঢোকে, মেয়েদের দিকে না তাকিয়ে আগুনের অন্য পাশে টুলে গিয়ে বসে। রুটি-বাঁধা কাপড়টি তখনও তার হাতে। মেয়েরা চোখাচোখি করে, নোরা রুটির পুঁটলিটি দেখায়।*
-
-**ক্যাথলিন:** *(একটু চরকা ঘুরিয়ে)* ওকে রুটিটা দাওনি?
-
-*মরিয়া না ঘুরেই মৃদু স্বরে বিলাপ করতে থাকে।*
-
-**ক্যাথলিন:** ওকে ঘোড়ায় চড়ে যেতে দেখেছ?
-
-*মরিয়া বিলাপ করেই চলে।*
-
-**ক্যাথলিন:** *(একটু অধৈর্য হয়ে)* ঈশ্বর তোমাকে ক্ষমা করুন; যা হয়ে গেছে তা নিয়ে বিলাপ না করে গলা তুলে বলো না কী দেখলে? বলছি, বার্টলিকে দেখেছ?
-
-### পৃষ্ঠা ১৫১
-
-**মরিয়া:** *(দুর্বল স্বরে)* আজ থেকে আমার বুক ভেঙে গেল।
-
-**ক্যাথলিন:** *(আগের মতো)* বার্টলিকে দেখেছ?
-
-**মরিয়া:** আমি সবচেয়ে ভয়ংকর জিনিস দেখেছি।
-
-**ক্যাথলিন:** *(চরকা ছেড়ে বাইরে তাকিয়ে)* ঈশ্বর তোমাকে ক্ষমা করুন; ওই তো সে সবুজ অন্তরীপের ওপর দিয়ে ঘুড়ি ছুটিয়ে যাচ্ছে, ধূসর টাট্টুটা তার পেছনে।
-
-**মরিয়া:** *(চমকে ওঠে, মাথা থেকে শাল খসে তার এলোমেলো সাদা চুল বেরিয়ে পড়ে; ভীত স্বরে)* ধূসর টাট্টু তার পেছনে...
-
-**ক্যাথলিন:** *(আগুনের কাছে এসে)* তোমার হয়েছেটা কী?
-
-**মরিয়া:** *(খুব ধীরে)* ব্রাইড ডারা যেদিন কোলে শিশু নিয়ে মৃত লোকটিকে দেখেছিল, তার পর থেকে মানুষ যা দেখেছে, তার মধ্যে সবচেয়ে ভয়ংকর জিনিস আমি দেখেছি।
-
-**ক্যাথলিন ও নোরা:** উহ্!
-
-*তারা আগুনের পাশে বৃদ্ধার সামনে গুটিসুটি হয়ে বসে।*
-
-**নোরা:** কী দেখেছ, আমাদের বলো।
-
-**মরিয়া:** আমি ঝরনা-কুয়োর কাছে গিয়ে দাঁড়িয়ে মনে মনে প্রার্থনা করছিলাম। তখন বার্টলি এল, লাল ঘুড়িটায় চড়ে, পেছনে ধূসর টাট্টু। *(যেন চোখের সামনে থেকে কিছু আড়াল করতে হাত তোলে।)* ঈশ্বরের পুত্র আমাদের রক্ষা করুন, নোরা!
-
-**ক্যাথলিন:** কী দেখলে তুমি?
-
-**মরিয়া:** আমি স্বয়ং মাইকেলকে দেখলাম।
-
-**ক্যাথলিন:** *(নরম স্বরে)* না, মা, তুমি মাইকেলকে দেখোনি; তার দেহ দূর উত্তরে পাওয়া গেছে, আর ঈশ্বরের কৃপায় সে যথাযথ সমাধি পেয়েছে।
-
-**মরিয়া:** *(কিছুটা জেদের সুরে)* আমি আজই তাকে ঘোড়া ছুটিয়ে যেতে দেখেছি। প্রথমে এল বার্টলি, লাল ঘুড়িতে; আমি "ঈশ্বর তোমার সহায় হোন" বলতে গেলাম, কিন্তু কথাটা গলায় আটকে গেল। সে দ্রুত চলে গেল; যেতে যেতে বলল, "ঈশ্বরের আশীর্বাদ
-
-### পৃষ্ঠা ১৫২
-
-তোমার ওপর", আর আমি কিছুই বলতে পারলাম না। তারপর কাঁদতে কাঁদতে ধূসর টাট্টুটার দিকে তাকালাম, দেখি তার পিঠে মাইকেল, গায়ে সুন্দর পোশাক, পায়ে নতুন জুতো।
-
-**ক্যাথলিন:** *(বিলাপ শুরু করে)* আজ থেকে আমরা শেষ হয়ে গেলাম। নিশ্চয়ই শেষ হয়ে গেলাম।
-
-**নোরা:** যাজক যে বললেন, সর্বশক্তিমান ঈশ্বর মাকে একটিও জীবিত পুত্র ছাড়া নিঃস্ব করবেন না?
-
-**মরিয়া:** *(নিচু অথচ স্পষ্ট স্বরে)* ওঁর মতো মানুষ সমুদ্রের কতটুকুই বা জানেন... বার্টলি এবার হারিয়ে যাবে। ইমনকে ডেকে সাদা তক্তা দিয়ে আমার জন্য একটা ভালো কফিন বানাও, ওদের পরে আমি আর বাঁচব না। এই ঘরে আমার স্বামী ছিল, শ্বশুর ছিল, আর ছয় ছেলে; ছ'টি চমৎকার পুরুষ, যদিও প্রত্যেককে পৃথিবীতে আনতে আমার বড় কষ্ট হয়েছিল। কাউকে পাওয়া গেছে, কাউকে যায়নি, কিন্তু এখন সবাই চলে গেছে... স্টিফেন আর শন প্রচণ্ড ঝড়ে হারিয়ে গিয়েছিল, পরে গোল্ডেন মাউথের গ্রেগরি উপসাগরে তাদের পাওয়া যায়, আর একই তক্তায় করে দু'জনকে ওই দরজা দিয়ে ঘরে আনা হয়।
-
-*সে একটু থামে। পেছনের আধখোলা দরজা দিয়ে কিছু যেন শুনে মেয়েরা চমকে ওঠে।*
-
-**নোরা:** *(ফিসফিস করে)* শুনলি, ক্যাথলিন? উত্তর-পূর্বে একটা আওয়াজ?
-
-**ক্যাথলিন:** *(ফিসফিস করে)* সমুদ্রতীরে কে যেন চিৎকার করে উঠল।
-
-**মরিয়া:** *(কিছু না শুনে বলে চলে)* শেমাস, তার বাবা, আর তার ঠাকুরদা এক অন্ধকার রাতে হারিয়ে যায়; সূর্য উঠলে তাদের কোনও চিহ্ন পাওয়া যায়নি। তারপর প্যাচ ডুবল, তার কুরাঘ নৌকা উল্টে গিয়ে। আমি এখানে বসে ছিলাম, বার্টলি তখন শিশু, আমার কোলে শুয়ে; দেখলাম দু'জন নারী, তিনজন,
-
-### পৃষ্ঠা ১৫৩
-
-চারজন নারী ঘরে ঢুকছে, বুকে ক্রুশচিহ্ন আঁকছে, মুখে কোনও কথা নেই। বাইরে তাকিয়ে দেখি পেছনে পুরুষেরা আসছে, আধখানা লাল পালে কী যেন ধরে আছে, আর তা থেকে টপটপ করে জল ঝরছে; অথচ দিনটা ছিল শুকনো, নোরা; দরজা পর্যন্ত জলের দাগ পড়ে যাচ্ছে।
-
-*সে দরজার দিকে হাত বাড়িয়ে আবার থামে। দরজা আস্তে খুলে যায়; বৃদ্ধা নারীরা চৌকাঠে ক্রুশচিহ্ন এঁকে ঢুকতে থাকে এবং মাথায় লাল পেটিকোট টেনে মঞ্চের সামনে হাঁটু গেড়ে বসে।*
-
-**মরিয়া:** *(আধো-ঘোরে, ক্যাথলিনকে)* এ কি প্যাচ, না মাইকেল, না কী?
-
-**ক্যাথলিন:** মাইকেলকে তো দূর উত্তরে পাওয়া গেছে, সে এখানে আসবে কী করে?
-
-**মরিয়া:** সমুদ্রে কত জোয়ান ছেলে ভেসে বেড়ায়; যাকে পেয়েছে সে মাইকেল, না তার মতো অন্য কেউ, ওরা জানবে কী করে? ন'দিন জলে আর বাতাসে থাকলে নিজের মা-ও বলতে পারে না সে কে।
-
-**ক্যাথলিন:** ও মাইকেলই, ঈশ্বর তার মঙ্গল করুন; দূর উত্তর থেকে তার কাপড়ের কিছু অংশ আমাদের পাঠিয়েছে।
-
-*সে মাইকেলের কাপড়গুলো মরিয়ার হাতে দেয়। মরিয়া ধীরে উঠে সেগুলো নেয়। নোরা বাইরে তাকায়।*
-
-**নোরা:** ওরা ধরাধরি করে কী যেন আনছে, তা থেকে জল ঝরে বড় পাথরগুলোর পাশে দাগ পড়ছে।
-
-**ক্যাথলিন:** *(ঘরে আসা নারীদের ফিসফিস করে)* ও কি বার্টলি?
-
-**একজন নারী:** হ্যাঁ, সে-ই। ঈশ্বর তার আত্মাকে শান্তি দিন।
-
-*দু'জন তরুণী ঢুকে টেবিল টেনে আনে। পুরুষেরা তক্তায় শোয়ানো, পালের টুকরোয় ঢাকা বার্টলির দেহ এনে টেবিলে রাখে।*
-
-**ক্যাথলিন:** *(নারীদের)* সে ডুবল কী করে?
-
-**একজন নারী:** ধূসর টাট্টুটা ধাক্কা মেরে তাকে সমুদ্রে ফেলে দেয়; সাদা পাথরে যেখানে প্রচণ্ড ঢেউ আছড়ে পড়ে, সেখানে সে ভেসে যায়।
-
-### পৃষ্ঠা ১৫৪
-
-*মরিয়া টেবিলের মাথার দিকে গিয়ে হাঁটু গেড়ে বসে। নারীরা ধীরে দুলে দুলে মৃদু বিলাপ করে। ক্যাথলিন ও নোরা টেবিলের অন্য প্রান্তে, আর পুরুষেরা দরজার কাছে হাঁটু গেড়ে বসে।*
-
-**মরিয়া:** *(মাথা তুলে, যেন চারপাশের কাউকে দেখছে না)* সবাই চলে গেছে, সমুদ্রের আর আমার কিছু করার নেই... দক্ষিণ থেকে ঝোড়ো বাতাস উঠলে, পূবে-পশ্চিমে ঢেউয়ের দুই গর্জন একে অন্যের গায়ে আছড়ে পড়লে, আমাকে আর রাত জেগে কাঁদতে আর প্রার্থনা করতে হবে না। সামহেইনের পরের অন্ধকার রাতগুলোতে আর পবিত্র জল আনতে যেতে হবে না; অন্য নারীরা যখন বিলাপ করবে, সমুদ্রের অবস্থা নিয়ে আমার মাথাব্যথা থাকবে না। *(নোরাকে।)* পবিত্র জলটা দে, নোরা, ড্রেসারের ওপর অল্প একটু আছে।
-
-*নোরা সেটি দেয়।*
-
-**মরিয়া:** *(মাইকেলের কাপড় বার্টলির পায়ের ওপর রেখে তার গায়ে পবিত্র জল ছিটিয়ে)* এমন নয় যে আমি তোমার জন্য সর্বশক্তিমান ঈশ্বরের কাছে প্রার্থনা করিনি, বার্টলি। অন্ধকার রাতে এত প্রার্থনা করেছি যে কী বলছি তুমি বুঝতেই পারতে না। কিন্তু এবার আমার বড় বিশ্রাম, আর সময়ও হয়েছে। সামহেইনের পরের দীর্ঘ রাতে এবার গভীর ঘুম হবে, খাওয়ার জন্য শুধু একটু ভেজা আটা আর হয়তো একটা দুর্গন্ধ মাছ জুটলেও।
-
-*সে আবার হাঁটু গেড়ে ক্রুশচিহ্ন এঁকে বিড়বিড় করে প্রার্থনা করে।*
-
-**ক্যাথলিন:** *(এক বৃদ্ধকে)* সূর্য উঠলে আপনি আর ইমন হয়তো একটা কফিন বানিয়ে দিতে পারবেন। মাইকেলকে পাওয়া যাবে ভেবে মা ভালো সাদা তক্তা কিনেছিল, ঈশ্বর তার সহায় হোন; আর কাজের ফাঁকে খাওয়ার জন্য নতুন পিঠে আছে।
-
-### পৃষ্ঠা ১৫৫
-
-**বৃদ্ধ:** *(তক্তাগুলোর দিকে তাকিয়ে)* সঙ্গে পেরেক আছে?
-
-**ক্যাথলিন:** নেই, কলাম; পেরেকের কথা আমাদের মনেই হয়নি।
-
-**আর একজন:** আশ্চর্য, এত কফিন বানাতে দেখেও বুড়ির পেরেকের কথা মনে পড়ল না!
-
-**ক্যাথলিন:** মা বুড়ো হয়ে যাচ্ছে, ভেঙেও পড়েছে।
-
-*মরিয়া আবার খুব ধীরে উঠে মাইকেলের কাপড়ের টুকরোগুলো দেহের পাশে ছড়িয়ে দেয় এবং শেষ পবিত্র জলটুকু ছিটিয়ে দেয়।*
-
-**নোরা:** *(ক্যাথলিনকে ফিসফিস করে)* মা এখন শান্ত, স্থির; অথচ মাইকেল যেদিন ডোবে, তার কান্না এখান থেকে ঝরনা-কুয়ো পর্যন্ত শোনা যাচ্ছিল। মা মাইকেলকেই বেশি ভালোবাসত, কেউ কি তা ভাবতে পারত?
-
-**ক্যাথলিন:** *(ধীরে, স্পষ্ট করে)* বুড়ো মানুষ যা-ই করুক, তাড়াতাড়ি ক্লান্ত হয়ে পড়ে; আর মা তো ন'দিন ধরে কেঁদেছে, বিলাপ করেছে, ঘর শোকে ভরিয়ে রেখেছে।
-
-**মরিয়া:** *(খালি পেয়ালাটি টেবিলে উপুড় করে রেখে বার্টলির পায়ের ওপর দু'হাত রাখে)* এবার সবাই একসঙ্গে, আর শেষ এসে গেছে। সর্বশক্তিমান ঈশ্বর বার্টলির আত্মাকে, মাইকেলের আত্মাকে, শেমাস আর প্যাচ, স্টিফেন আর শনের আত্মাকে দয়া করুন; *(মাথা নত করে)* আর তিনি দয়া করুন আমার আত্মাকে, নোরা, এবং পৃথিবীতে বেঁচে থাকা প্রত্যেকের আত্মাকে।
-
-*সে থামে; নারীদের বিলাপ একটু জোরে ওঠে, তারপর মিলিয়ে যায়।*
-
-**মরিয়া:** *(বলে চলে)* সর্বশক্তিমান ঈশ্বরের কৃপায় মাইকেল দূর উত্তরে যথাযথ সমাধি পেয়েছে। বার্টলি সাদা তক্তার সুন্দর কফিন পাবে, আর অবশ্যই গভীর কবর। এর বেশি আর কী চাইতে পারি? কোনও মানুষই চিরকাল বাঁচে না, আমাদের সন্তুষ্ট থাকতেই হবে।
-
-*সে আবার হাঁটু গেড়ে বসে; ধীরে পর্দা নামে।*
-</script>
 <script>
-// Sound effects are generated in the browser, so no audio files are needed.
-let ac;
-function audio(){ac=ac||new (window.AudioContext||window.webkitAudioContext)();ac.resume();return ac;}
-function noise(at,dur,freq,vol,type='lowpass'){
-  const c=audio(),b=c.createBuffer(1,c.sampleRate*dur,c.sampleRate),d=b.getChannelData(0);
-  for(let i=0;i<d.length;i++)d[i]=Math.random()*2-1;
-  const s=c.createBufferSource(),f=c.createBiquadFilter(),g=c.createGain(),t=c.currentTime+at;
-  s.buffer=b;f.type=type;f.frequency.value=freq;
-  g.gain.setValueAtTime(.001,t);g.gain.exponentialRampToValueAtTime(vol,t+dur*.3);g.gain.exponentialRampToValueAtTime(.001,t+dur);
-  s.connect(f).connect(g).connect(c.destination);s.start(t);
-}
-function tone(at,dur,freq,vol,end=freq){
-  const c=audio(),o=c.createOscillator(),g=c.createGain(),t=c.currentTime+at;
-  o.frequency.setValueAtTime(freq,t);o.frequency.linearRampToValueAtTime(end,t+dur);
-  g.gain.setValueAtTime(.001,t);g.gain.exponentialRampToValueAtTime(vol,t+.05);g.gain.exponentialRampToValueAtTime(.001,t+dur);
-  o.connect(g).connect(c.destination);o.start(t);o.stop(t+dur);
-}
-const repeat=(n,gap,fn)=>{for(let i=0;i<n;i++)fn(i*gap);};
-const EFFECTS=[ // first match wins; returns length in seconds
-  [/bell/,()=>{tone(0,2.5,440,.2);tone(0,2,1108,.07);return 2.5}],
-  [/keen/,()=>{tone(0,1.5,520,.1,420);tone(1.3,1.5,480,.1,370);return 2.8}],
-  [/MUSIC/,()=>{[392,440,523,440].forEach((f,i)=>tone(i*.6,.9,f,.12));return 3}],
-  [/coin/,()=>{repeat(4,.12,t=>tone(t,.2,2400+Math.random()*600,.1));return .7}],
-  [/water|drip/,()=>{repeat(5,.3,t=>tone(t,.12,900,.15,1500));return 1.6}],
-  [/door/,()=>{tone(0,.7,180,.08,320);noise(.7,.25,200,.8);return 1}],
-  [/step|boot|hoo|tap/,()=>{repeat(5,.35,t=>noise(t,.12,350,.7));return 1.8}],
-  [/wheel/,()=>{repeat(12,.13,t=>noise(t,.08,900,.25,'bandpass'));return 1.6}],
-  [/fire|rustl|cloth|knife|rope|bread|dough|turf crackl/,()=>{repeat(10,.12,t=>noise(t,.09,3000,.15,'highpass'));return 1.3}],
-  [/wave|sea|wind|storm/,()=>{noise(0,3,600,.6);return 3}],
-  [/./,()=>{noise(0,.3,400,.8);noise(.4,.3,300,.5);return .8}]
+// =====================================================
+// 1. FULL SCRIPT DATA (Pages 141–155) WITH BENGALI
+// =====================================================
+const SCRIPT = [
+  { page: 141, type: "sfx", text: "Soft Irish flute over distant waves", sfx: "flute" },
+  { page: 141, type: "narrator", speaker: "NARRATOR", en: "Riders to the Sea, by John Millington Synge. A play in one act.", bn: "রাইডার্স টু দ্য সি, জন মিলিংটন সিনজ রচিত। একাঙ্ক নাটক।" },
+  { page: 141, type: "narrator", speaker: "NARRATOR", en: "About the Dramatist. John Millington Synge (1871-1909) was a pioneering Irish dramatist and poet whose work significantly contributed to the Irish Literary Revival. Synge is renowned for his vivid portrayals of rural Irish life, often drawing on local dialects, folklore, and the stark realities of island existence.", bn: "নাট্যকার পরিচিতি: জন মিলিংটন সিনজ (১৮৭১-১৯০৯) ছিলেন একজন অগ্রণী আইরিশ নাট্যকার ও কবি, যাঁর কাজ আইরিশ সাহিত্য পুনরুজ্জীবনে গুরুত্বপূর্ণ অবদান রেখেছিল। সিনজ গ্রামীণ আইরিশ জীবনের প্রাণবন্ত চিত্রায়ণের জন্য বিখ্যাত।" },
+  { page: 141, type: "narrator", speaker: "NARRATOR", en: "About the Drama. Riders to the Sea is one of Synge's most celebrated one-act plays. Set on a remote Aran Islands backdrop, the play centers on the relentless struggle of an Irish family against the overwhelming force of the sea. Through its stark, poetic language, the play explores themes of fatalism, the indomitable power of nature, and the enduring human spirit in the face of inevitable loss.", bn: "নাটক পরিচিতি: রাইডার্স টু দ্য সি সিনজের সবচেয়ে celebrated একাঙ্ক নাটকগুলোর একটি। দূরবর্তী আরান দ্বীপপুঞ্জের পটভূমিতে রচিত এই নাটকের কেন্দ্রে রয়েছে সমুদ্রের প্রবল শক্তির বিরুদ্ধে একটি আইরিশ পরিবারের নিরলস সংগ্রাম। এটি নিয়তিবাদ ও প্রকৃতির অপরাজেয় শক্তির বিষয়কে অন্বেষণ করে।" },
+  { page: 141, type: "sfx", text: "One heavy wave crashes", sfx: "wave" },
+
+  { page: 142, type: "narrator", speaker: "NARRATOR", en: "Persons: Maurya, an old woman. Bartley, her son. Cathleen, her daughter. Nora, a younger daughter. Men and women.", bn: "চরিত্রাবলি: মৌরিয়া (বৃদ্ধা), বার্টলি (ছেলে), ক্যাথলিন (মেয়ে), নোরা (ছোট মেয়ে), পুরুষ ও নারীরা।" },
+  { page: 142, type: "sfx", text: "Turf fire crackles; spinning wheel starts", sfx: "door" },
+  { page: 142, type: "narrator", speaker: "NARRATOR", en: "An Island of the West of Ireland. Cottage kitchen, with nets, oil-skins, spinning wheel, and new boards by the wall. Cathleen finishes kneading cake and begins to spin at the wheel. Nora puts her head in at the door.", bn: "পশ্চিম আয়ারল্যান্ডের একটি দ্বীপ। কুটিরের রান্নাঘর। ক্যাথলিন পিঠা মাখা শেষ করে চরকায় সুতা কাটতে শুরু করে। নোরা দরজায় মাথা গলিয়ে ঢোকে।" },
+  { page: 142, type: "dialogue", speaker: "NORA", en: "Where is she?", bn: "নোরা: সে কোথায়?" },
+  { page: 142, type: "dialogue", speaker: "CATHLEEN", en: "She's lying down, God help her, and may be sleeping, if she's able.", bn: "ক্যাথলিন: সে শুয়ে আছে, ঈশ্বর তার মঙ্গল করুন, আর সম্ভব হলে ঘুমাচ্ছে।" },
+  { page: 142, type: "dialogue", speaker: "CATHLEEN", en: "What is it you have?", bn: "ক্যাথলিন: তোমার কাছে কী?" },
+  { page: 142, type: "dialogue", speaker: "NORA", en: "The young priest is after bringing them. It's a shirt and a plain stocking were got off a drowned man in Donegal.", bn: "নোরা: যুবক যাজক এগুলো এনেছেন। ডোনেগালে এক ডুবে যাওয়া লোকের কাছ থেকে পাওয়া একটি শার্ট এবং একটি সাধারণ মোজা।" },
+  { page: 142, type: "dialogue", speaker: "NORA", en: "We're to find out if it's Michael's they are, some time herself will be down looking by the sea.", bn: "নোরা: আমাদের খুঁজে বের করতে হবে এগুলো মাইকেলের কি না, কিছু সময় পর সে নিজেই সমুদ্রের ধারে দেখতে নামবে।" },
+  { page: 142, type: "dialogue", speaker: "CATHLEEN", en: "How would they be Michael's, Nora. How would he go the length of that way to the far north?", bn: "ক্যাথলিন: এগুলো মাইকেলের হবে কী করে, নোরা? সে কীভাবে এত দূর উত্তরে যাবে?" },
+
+  { page: 143, type: "dialogue", speaker: "NORA", en: "The young priest says he's known the like of it. If it's Michael's they are, says he, you can tell herself he's got a clean burial by the grace of God, and if they're not his, let no one say a word about them, for she'll be getting her death with crying and lamenting.", bn: "নোরা: যুবক যাজক বলেন যদি এগুলো মাইকেলের হয়, তুমি তাকে বলতে পার সে ঈশ্বরের কৃপায় পবিত্র সমাধি পেয়েছে, আর যদি তার না হয় তবে কেউ যেন একটি কথাও না বলে, কারণ কাঁদতে কাঁদতে সে মৃত্যুর মুখে পড়বে।" },
+  { page: 143, type: "sfx", text: "Wind gust; door blows open", sfx: "wind" },
+  { page: 143, type: "dialogue", speaker: "CATHLEEN", en: "Did you ask him would he stop Bartley going this day with the horses to the Galway fair?", bn: "ক্যাথলিন: তুমি কি তাকে জিজ্ঞেস করেছিলে সে বার্টলিকে আজ ঘোড়া নিয়ে গলওয়ে মেলায় যেতে বাধা দেবে কি না?" },
+  { page: 143, type: "dialogue", speaker: "NORA", en: "I won't stop him, says he, but let you not be afraid. Herself does be saying prayers half through the night, and the Almighty God won't leave her destitute, says he, with no son living.", bn: "নোরা: আমি তাকে বাধা দেব না, তিনি বলেন, কিন্তু তোমরা ভয় পেয়ো না। সে অর্ধেক রাত প্রার্থনা করে, আর সর্বশক্তিমান ঈশ্বর তাকে কোনো জীবিত পুত্র ছাড়া নিঃসঙ্গ করবেন না।" },
+  { page: 143, type: "dialogue", speaker: "CATHLEEN", en: "Is the sea bad by the white rocks, Nora?", bn: "ক্যাথলিন: সাদা পাথরের কাছে সমুদ্র কি খারাপ, নোরা?" },
+  { page: 143, type: "sfx", text: "Sea roar swells", sfx: "wave" },
+  { page: 143, type: "dialogue", speaker: "NORA", en: "Middling bad, God help us. There's a great roaring in the west, and it's worse it'll be getting when the tide's turned to the wind. Shall I open it now?", bn: "নোরা: মাঝারি খারাপ, ঈশ্বর আমাদের রক্ষা করুন। পশ্চিমে প্রচণ্ড গর্জন হচ্ছে, আর জোয়ার ঘুরলে আরও খারাপ হবে। আমি কি এখন এটি খুলব?" },
+  { page: 143, type: "dialogue", speaker: "CATHLEEN", en: "May be she'd wake up on us, and come in before we'd done. It's a long time we'll be, and the two of us crying.", bn: "ক্যাথলিন: হয়তো সে জেগে উঠবে, আর আমরা শেষ করার আগেই ঢুকে পড়বে। আমরা দুজনে কাঁদতে কাঁদতে অনেক সময় নেব।" },
+  { page: 143, type: "dialogue", speaker: "NORA", en: "She's moving about on the bed. She'll be coming in a minute.", bn: "নোরা: সে বিছানায় নড়াচড়া করছে। এক মিনিটেই সে আসবে।" },
+  { page: 143, type: "dialogue", speaker: "CATHLEEN", en: "Give me the ladder, and I'll put them up in the turf-loft, the way she won't know of them at all, and maybe when the tide turns she'll be going down to see would he be floating from the east.", bn: "ক্যাথলিন: আমাকে মইটা দাও, আমি এগুলো টার্ফ-লফটে রেখে দেব, যাতে সে জানতে না পারে, আর হয়তো জোয়ার ঘুরলে সে দেখতে যাবে সে কি পূর্ব দিক থেকে ভেসে আসছে।" },
+
+  { page: 144, type: "sfx", text: "Wooden ladder knocks; inner door opens", sfx: "door" },
+  { page: 144, type: "dialogue", speaker: "MAURYA", en: "Isn't it turf enough you have for this day and evening?", bn: "মৌরিয়া: আজকের দিন ও সন্ধ্যার জন্য কি তোমার যথেষ্ট পিট নেই?" },
+  { page: 144, type: "dialogue", speaker: "CATHLEEN", en: "There's a cake baking at the fire for a short space, and Bartley will want it when the tide turns if he goes to Connemara.", bn: "ক্যাথলিন: আগুনে অল্পক্ষণের জন্য একটি পিঠা সেঁকা হচ্ছে, আর বার্টলি কোনেমারায় গেলে জোয়ার ঘুরলে তার তা লাগবে।" },
+  { page: 144, type: "dialogue", speaker: "MAURYA", en: "He won't go this day with the wind rising from the south and west. He won't go this day, for the young priest will stop him surely.", bn: "মৌরিয়া: দক্ষিণ ও পশ্চিম থেকে বাতাস উঠছে, তাই সে আজ যাবে না। যুবক যাজক নিশ্চয়ই তাকে বাধা দেবেন।" },
+  { page: 144, type: "dialogue", speaker: "NORA", en: "He'll not stop him, mother, and I heard Eamon Simon and Stephen Pheety and Colum Shawn saying he would go.", bn: "নোরা: তিনি তাকে বাধা দেবেন না, মা, এবং আমি ইমন সাইমন, স্টিফেন ফিটি ও কলাম শনকে বলতে শুনেছি সে যাবে।" },
+  { page: 144, type: "dialogue", speaker: "MAURYA", en: "Where is he itself?", bn: "মৌরিয়া: সে নিজে কোথায়?" },
+  { page: 144, type: "dialogue", speaker: "NORA", en: "He went down to see would there be another boat sailing in the week, and I'm thinking it won't be long till he's here now, for the tide's turning at the green head, and the hooker's tacking from the east.", bn: "নোরা: সে নিচে গেছে দেখতে এ সপ্তাহে অন্য নৌকা যাবে কি না, আর আমার মনে হয় না বেশি দেরি হবে, কারণ সবুজ মাথায় জোয়ার ঘুরছে, আর হুকার নৌকা পূর্ব দিক থেকে ট্যাকিং করছে।" },
+  { page: 144, type: "dialogue", speaker: "CATHLEEN", en: "I hear some one passing the big stones.", bn: "ক্যাথলিন: আমি কাউকে বড় পাথরগুলো পার হতে শুনছি।" },
+  { page: 144, type: "dialogue", speaker: "NORA", en: "He's coming now, and he's in a hurry.", bn: "নোরা: সে এখনই আসছে, আর তাড়াহুড়ো করছে।" },
+  { page: 144, type: "dialogue", speaker: "BARTLEY", en: "Where is the bit of new rope, Cathleen, was bought in Connemara?", bn: "বার্টলি: নতুন দড়ির টুকরোটা কোথায়, ক্যাথলিন, যা কোনেমারায় কেনা হয়েছিল?" },
+  { page: 144, type: "dialogue", speaker: "CATHLEEN", en: "Give it to him, Nora; it's on a nail by the white boards. I hung it up this morning, for the pig with the black feet was eating it.", bn: "ক্যাথলিন: ওকে দিয়ে দাও, নোরা; সাদা তক্তার পাশে পেরেকে ঝুলছে। আজ সকালে ঝুলিয়ে রেখেছি, কারণ কালো পায়ের শূকরটা তা খাচ্ছিল।" },
+  { page: 144, type: "dialogue", speaker: "NORA", en: "Is that it, Bartley?", bn: "নোরা: এটা কি, বার্টলি?" },
+
+  { page: 145, type: "dialogue", speaker: "MAURYA", en: "You'd do right to leave that rope, Bartley, hanging by the boards, if Michael is washed up tomorrow morning, or the next morning, or any morning in the week, for it's a deep grave we'll make him by the grace of God.", bn: "মৌরিয়া: তুমি ঠিকই করবে দড়িটা রেখে দিলে, বার্টলি, যদি কাল সকালে মাইকেল ভেসে ওঠে, কারণ ঈশ্বরের কৃপায় আমরা তাকে গভীর কবর দেব।" },
+  { page: 145, type: "dialogue", speaker: "BARTLEY", en: "I've no halter the way I can ride down on the mare, and I must go now quickly. This is the one boat going for two weeks or beyond it, and the fair will be a good fair for horses I heard them saying below.", bn: "বার্টলি: আমার কোনো হাল্টার নেই যাতে ঘোড়ায় চড়ে নিচে যেতে পারি, আর আমাকে এখনই যেতে হবে। দু সপ্তাহের মধ্যে এটাই একমাত্র নৌকা, আর নিচে লোকেরা বলছিল ঘোড়ার মেলা ভালো হবে।" },
+  { page: 145, type: "dialogue", speaker: "MAURYA", en: "It's a hard thing they'll be saying below if the body is washed up and there's no man in it to make the coffin, and I after giving a big price for the finest white boards you'd find in Connemara.", bn: "মৌরিয়া: নিচে লোকেরা কঠিন কথা বলবে যদি মৃতদেহ ভেসে ওঠে আর কফিন বানানোর লোক না থাকে, অথচ আমি সেরা সাদা তক্তার জন্য বড় দাম দিয়েছি।" },
+  { page: 145, type: "dialogue", speaker: "BARTLEY", en: "How would it be washed up, and we after looking each day for nine days, and a strong wind blowing a while back from the west and south?", bn: "বার্টলি: তা ভেসে উঠবে কী করে, আমরা ন'দিন ধরে প্রতিদিন খুঁজছি, আর কিছুদিন আগে পশ্চিম ও দক্ষিণ থেকে প্রচণ্ড বাতাস বইছিল?" },
+  { page: 145, type: "sfx", text: "Low, uneasy drone", sfx: "flute" },
+  { page: 145, type: "dialogue", speaker: "MAURYA", en: "If it wasn't found itself, that wind is raising the sea, and there was a star up against the moon, and it rising in the night. If it was a hundred horses, or a thousand horses you had itself, what is the price of a thousand horses against a son where there is one son only?", bn: "মৌরিয়া: যদি তা না-ও পাওয়া যায়, সেই বাতাস সমুদ্রকে উত্তাল করছে, আর রাতে চাঁদের পাশে তারা উঠেছিল। হাজার ঘোড়াও থাকলে একমাত্র পুত্রের তুলনায় তার দামই বা কী?" },
+  { page: 145, type: "dialogue", speaker: "BARTLEY", en: "Let you go down each day, and see the sheep aren't jumping in on the rye, and if the jobber comes you can sell the pig with the black feet if there is a good price going.", bn: "বার্টলি: তুমি প্রতিদিন নিচে যেয়ো, দেখো ভেড়াগুলো রাই ক্ষেতে না পড়ে, আর ব্যবসায়ী এলে কালো পায়ের শূকরটা ভালো দাম পেলে বিক্রি করে দিও।" },
+  { page: 145, type: "dialogue", speaker: "MAURYA", en: "How would the like of her get a good price for a pig?", bn: "মৌরিয়া: ওর মতো মেয়ে কীভাবে শূকরের ভালো দাম পাবে?" },
+
+  { page: 146, type: "dialogue", speaker: "BARTLEY", en: "If the west wind holds with the last bit of the moon let you and Nora get up weed enough for another cock for the kelp. It's hard set we'll be from this day with no one in it but one man to work.", bn: "বার্টলি: চাঁদের শেষ ভাগে পশ্চিমা বাতাস থাকলে তুমি আর নোরা কেল্পের জন্য যথেষ্ট আগাছা তুলে রাখো। আজ থেকে একজন লোক ছাড়া আমরা কঠিন অবস্থায় পড়ব।" },
+  { page: 146, type: "dialogue", speaker: "MAURYA", en: "It's hard set we'll be surely the day you're drowned with the rest. What way will I live and the girls with me, and I an old woman looking for the grave?", bn: "মৌরিয়া: তুমি বাকিদের মতো ডুবে গেলে আমরা নিশ্চয়ই কঠিন অবস্থায় পড়ব। আমি আর মেয়েরা কীভাবে বাঁচব, আর আমি বৃদ্ধা হয়ে কবরের খোঁজে থাকব?" },
+  { page: 146, type: "dialogue", speaker: "BARTLEY", en: "Is she coming to the pier?", bn: "বার্টলি: সে কি ঘাটে আসছে?" },
+  { page: 146, type: "dialogue", speaker: "NORA", en: "She's passing the green head and letting fall her sails.", bn: "নোরা: সে সবুজ মাথা পার হচ্ছে আর পাল নামাচ্ছে।" },
+  { page: 146, type: "dialogue", speaker: "BARTLEY", en: "I'll have half an hour to go down, and you'll see me coming again in two days, or in three days, or maybe in four days if the wind is bad.", bn: "বার্টলি: নিচে যেতে আধা ঘণ্টা লাগবে, আর তোমরা আমাকে দু'দিনে বা তিন দিনে, বাতাস খারাপ হলে চার দিনে ফিরতে দেখবে।" },
+  { page: 146, type: "dialogue", speaker: "MAURYA", en: "Isn't it a hard and cruel man won't hear a word from an old woman, and she holding him from the sea?", bn: "মৌরিয়া: এ কেমন নিষ্ঠুর লোক যে বৃদ্ধার একটি কথাও শোনে না, আর সে তাকে সমুদ্র থেকে আটকে রাখছে?" },
+  { page: 146, type: "dialogue", speaker: "CATHLEEN", en: "It's the life of a young man to be going on the sea, and who would listen to an old woman with one thing and she saying it over?", bn: "ক্যাথলিন: সমুদ্রে যাওয়াই তরুণের জীবন, আর বৃদ্ধা একই কথা বারবার বললে তার কথা কে শোনে?" },
+  { page: 146, type: "dialogue", speaker: "BARTLEY", en: "I must go now quickly. I'll ride down on the red mare, and the gray pony'll run behind me. The blessing of God on you.", bn: "বার্টলি: আমাকে এখনই যেতে হবে। আমি লাল ঘোড়ায় চড়ে যাব, ধূসর টাট্টু পেছনে ছুটবে। ঈশ্বরের আশীর্বাদ তোমাদের ওপর।" },
+  { page: 146, type: "sfx", text: "Door shuts; hooves fade away; mournful string note", sfx: "bell" },
+  { page: 146, type: "dialogue", speaker: "MAURYA", en: "He's gone now, God spare us, and we'll not see him again. He's gone now, and when the black night is falling I'll have no son left me in the world.", bn: "মৌরিয়া: সে চলে গেল, ঈশ্বর আমাদের রক্ষা করুন, আর আমরা তাকে দেখব না। কালো রাত নামলে পৃথিবীতে আমার কোনো ছেলে থাকবে না।" },
+
+  { page: 147, type: "dialogue", speaker: "CATHLEEN", en: "Why wouldn't you give him your blessing and he looking round in the door? Isn't it sorrow enough is on everyone in this house without your sending him out with an unlucky word behind him, and a hard word in his ear?", bn: "ক্যাথলিন: দরজায় তাকিয়ে থাকা অবস্থায় তুমি তাকে আশীর্বাদ করলে না কেন? তুমি তাকে পেছনে অশুভ কথা আর কানে কঠোর কথা দিয়ে পাঠালে?" },
+  { page: 147, type: "dialogue", speaker: "NORA", en: "You're taking away the turf from the cake.", bn: "নোরা: তুমি পিঠার নিচ থেকে পিট সরিয়ে দিচ্ছ।" },
+  { page: 147, type: "dialogue", speaker: "CATHLEEN", en: "The Son of God forgive us, Nora, we're after forgetting his bit of bread.", bn: "ক্যাথলিন: ঈশ্বরের পুত্র আমাদের ক্ষমা করুন, নোরা, আমরা তার এক টুকরো রুটি ভুলে গেছি।" },
+  { page: 147, type: "dialogue", speaker: "NORA", en: "And it's destroyed he'll be going till dark night, and he after eating nothing since the sun went up.", bn: "নোরা: সূর্য ওঠার পর কিছু না খেয়ে সে কালো রাত পর্যন্ত ধ্বংস হয়ে যাবে।" },
+  { page: 147, type: "dialogue", speaker: "CATHLEEN", en: "It's destroyed he'll be surely. There's no sense left on any person in a house where an old woman will be talking for ever.", bn: "ক্যাথলিন: সে নিশ্চয়ই ধ্বংস হয়ে যাবে। যে ঘরে বৃদ্ধা অনবরত কথা বলে সেখানে কারো বুদ্ধি থাকে না।" },
+  { page: 147, type: "dialogue", speaker: "CATHLEEN", en: "Let you go down now to the spring well and give him this and he passing. You'll see him then and the dark word will be broken, and you can say God speed you, the way he'll be easy in his mind.", bn: "ক্যাথলিন: তুমি এখন ঝরনার কূয়ার কাছে যাও আর তাকে এটা দাও। অশুভ কথা ভেঙে যাবে, আর তুমি বলবে ঈশ্বর তোমার সহায় হোন।" },
+  { page: 147, type: "dialogue", speaker: "MAURYA", en: "I will be in it as soon as himself?", bn: "মৌরিয়া: আমি কি তার মতোই তাড়াতাড়ি পৌঁছাব?" },
+  { page: 147, type: "dialogue", speaker: "CATHLEEN", en: "If you go now quickly.", bn: "ক্যাথলিন: যদি এখনই তাড়াতাড়ি যাও।" },
+  { page: 147, type: "dialogue", speaker: "MAURYA", en: "It's hard set I am to walk.", bn: "মৌরিয়া: আমি হাঁটতে অক্ষম হয়ে পড়েছি।" },
+  { page: 147, type: "dialogue", speaker: "CATHLEEN", en: "Give her the stick, Nora, or maybe she'll slip on the big stones.", bn: "ক্যাথলিন: তাকে লাঠিটা দাও, নোরা, নইলে বড় পাথরে পিছলে পড়বে।" },
+
+  { page: 148, type: "dialogue", speaker: "NORA", en: "What stick?", bn: "নোরা: কোন লাঠি?" },
+  { page: 148, type: "dialogue", speaker: "CATHLEEN", en: "The stick Michael brought from Connemara.", bn: "ক্যাথলিন: যে লাঠি মাইকেল কোনেমারা থেকে এনেছিল।" },
+  { page: 148, type: "dialogue", speaker: "MAURYA", en: "In the big world the old people do be leaving things after them for their sons and children, but in this place it is the young men do be leaving things behind for them that do be old.", bn: "মৌরিয়া: বড় দুনিয়ায় বৃদ্ধরা ছেলে-মেয়ের জন্য জিনিস রেখে যায়, কিন্তু এখানে তরুণরাই বৃদ্ধদের জন্য জিনিস রেখে যায়।" },
+  { page: 148, type: "dialogue", speaker: "CATHLEEN", en: "Wait, Nora, maybe she'd turn back quickly. She's that sorry, God help her, you wouldn't know the thing she'd do.", bn: "ক্যাথলিন: দাঁড়াও, নোরা, হয়তো সে তাড়াতাড়ি ফিরে আসবে। সে এমনই দুঃখিত, তুমি জানো না সে কী করবে।" },
+  { page: 148, type: "dialogue", speaker: "NORA", en: "Is she gone round by the bush?", bn: "নোরা: সে কি ঝোপের পাশ দিয়ে ঘুরে গেছে?" },
+  { page: 148, type: "dialogue", speaker: "CATHLEEN", en: "She's gone now. Throw it down quickly, for the Lord knows when she'll be out of it again.", bn: "ক্যাথলিন: সে চলে গেছে। তাড়াতাড়ি নিচে ফেলে দাও, সে আবার কখন ফিরবে কে জানে।" },
+  { page: 148, type: "dialogue", speaker: "NORA", en: "The young priest said he'd be passing tomorrow, and we might go down and speak to him below if it's Michael's they are surely.", bn: "নোরা: যাজক বলেছিলেন তিনি কাল আসবেন, এগুলো মাইকেলের হলে আমরা নিচে গিয়ে তাঁর সাথে কথা বলব।" },
+  { page: 148, type: "dialogue", speaker: "CATHLEEN", en: "Did he say what way they were found?", bn: "ক্যাথলিন: তিনি বলেছিলেন কীভাবে এগুলো পাওয়া গেছে?" },
+  { page: 148, type: "dialogue", speaker: "NORA", en: "There were two men, says he, and they rowing round with poteen before the cocks crowed, and the oar of one of them caught the body, and they passing the black cliffs of the north.", bn: "নোরা: দু'জন লোক ছিল, তিনি বলেন, মোরগ ডাকার আগেই তারা পোটিন নিয়ে দাঁড় বাইছিল, একজনের বৈঠা লাশে লেগেছিল।" },
+  { page: 148, type: "dialogue", speaker: "CATHLEEN", en: "Give me a knife, Nora, the string's perished with the salt water, and there's a black knot on it you wouldn't loosen in a week.", bn: "ক্যাথলিন: আমাকে ছুরি দাও, নোরা, সুতাটা নোনা জলে নষ্ট, আর তাতে কালো গিঁট আছে যা এক সপ্তাহেও খুলবে না।" },
+  { page: 148, type: "dialogue", speaker: "NORA", en: "I've heard tell it was a long way to Donegal.", bn: "নোরা: আমি শুনেছি ডোনেগাল অনেক দূর।" },
+
+  { page: 149, type: "dialogue", speaker: "NORA", en: "And what time would a man take, and he floating?", bn: "নোরা: আর একজন লোক ভেসে ভেসে যেতে কত সময় নেবে?" },
+  { page: 149, type: "dialogue", speaker: "CATHLEEN", en: "The Lord spare us, Nora! isn't it a queer hard thing to say if it's his they are surely?", bn: "ক্যাথলিন: প্রভু আমাদের রক্ষা করুন! এগুলো তার কি না বলা কঠিন নয়?" },
+  { page: 149, type: "dialogue", speaker: "NORA", en: "I'll get his shirt off the hook the way we can put the one flannel on the other. It's not with them, Cathleen, and where will it be?", bn: "নোরা: আমি হুক থেকে তার শার্ট নামাই যাতে ফ্ল্যানেল মেলাতে পারি। এটা ওগুলোর সাথে নেই, কোথায় থাকবে?" },
+  { page: 149, type: "dialogue", speaker: "CATHLEEN", en: "I'm thinking Bartley put it on him in the morning, for his own shirt was heavy with the salt in it. There's a bit of a sleeve was of the same stuff. Give me that and it will do.", bn: "ক্যাথলিন: বার্টলি সকালে সেটা পরেছিল, কারণ তার শার্ট লবণে ভারী ছিল। একই কাপড়ের হাতার টুকরো আছে। ওটা দাও।" },
+  { page: 149, type: "dialogue", speaker: "CATHLEEN", en: "It's the same stuff, Nora; but if it is itself, aren't there great rolls of it in the shops of Galway, and isn't it many another man may have a shirt of it as well as Michael himself?", bn: "ক্যাথলিন: একই কাপড়, নোরা; কিন্তু গলওয়ের দোকানে এর বড় রোল নেই কি, আর মাইকেলের মতো আরও অনেকেরই এ শার্ট থাকতে পারে?" },
+  { page: 149, type: "dialogue", speaker: "NORA", en: "It's Michael, Cathleen, it's Michael; God spare his soul, and what will herself say when she hears this story, and Bartley on the sea?", bn: "নোরা: এটা মাইকেল, ক্যাথলিন, এটা মাইকেল; ঈশ্বর তার আত্মার মঙ্গল করুন, আর বার্টলি সমুদ্রে থাকা অবস্থায় সে কী বলবে?" },
+  { page: 149, type: "dialogue", speaker: "NORA", en: "It's the second one of the third pair I knitted, and I put up three score stitches, and I dropped four of them.", bn: "নোরা: আমি তৃতীয় জোড়ার দ্বিতীয়টা বুনেছিলাম, তাতে ষাটটি সেলাই দিয়েছিলাম, চারটি ফেলে দিয়েছিলাম।" },
+  { page: 149, type: "dialogue", speaker: "CATHLEEN", en: "It's that number is in it. Ah, Nora, isn't it a bitter thing to think of him floating that way to the far north, and no one to keen him but the black hags that do be flying on the sea?", bn: "ক্যাথলিন: ঠিক সেই সংখ্যাই আছে। আহ, নোরা, সমুদ্রে উড়ে বেড়ানো কালো ডাইনিদের ছাড়া তাকে কাঁদানোর কেউ নেই, এ ভাবা কত তিক্ত!" },
+
+  { page: 150, type: "dialogue", speaker: "NORA", en: "And isn't it a pitiful thing when there is nothing left of a man who was a great rower and fisher, but a bit of an old shirt and a plain stocking?", bn: "নোরা: একজন মহান দাঁড়বাদক ও জেলের অবশিষ্ট হিসেবে পুরনো শার্টের টুকরো আর সাধারণ মোজা ছাড়া কিছু না থাকা কত করুণ!" },
+  { page: 150, type: "dialogue", speaker: "CATHLEEN", en: "Tell me is herself coming, Nora? I hear a little sound on the path.", bn: "ক্যাথলিন: বলো তো, সে আসছে কি? পথে শব্দ শুনছি।" },
+  { page: 150, type: "dialogue", speaker: "NORA", en: "She is, Cathleen. She's coming up to the door.", bn: "নোরা: হ্যাঁ, ক্যাথলিন। সে দরজার দিকে আসছে।" },
+  { page: 150, type: "dialogue", speaker: "CATHLEEN", en: "Put these things away before she'll come in. Maybe it's easier she'll be after giving her blessing to Bartley, and we won't let on we've heard anything the time he's on the sea.", bn: "ক্যাথলিন: সে ঢোকার আগেই এগুলো সরাও। বার্টলিকে আশীর্বাদ করার পর হয়তো হালকা হবে, আমরা কিছু শুনেছি বলে দেখাব না।" },
+  { page: 150, type: "dialogue", speaker: "NORA", en: "Will she see it was crying I was?", bn: "নোরা: আমি কেঁদেছিলাম তা সে দেখবে?" },
+  { page: 150, type: "dialogue", speaker: "CATHLEEN", en: "Keep your back to the door the way the light'll not be on you.", bn: "ক্যাথলিন: দরজার দিকে পিঠ করে থাকো যাতে আলো তোমার ওপর না পড়ে।" },
+  { page: 150, type: "dialogue", speaker: "CATHLEEN", en: "You didn't give him his bit of bread?", bn: "ক্যাথলিন: তুমি তাকে রুটির টুকরো দাও নি?" },
+  { page: 150, type: "dialogue", speaker: "CATHLEEN", en: "God forgive you; isn't it a better thing to raise your voice and tell what you seen, than to be making lamentation for a thing that's done? Did you see Bartley, I'm saying to you?", bn: "ক্যাথলিন: ঈশ্বর তোমাকে ক্ষমা করুন; বিলাপ করার চেয়ে গলা তুলে যা দেখেছ বলা ভালো নয়? তুমি বার্টলিকে দেখেছ কি?" },
+
+  { page: 151, type: "dialogue", speaker: "MAURYA", en: "My heart's broken from this day.", bn: "মৌরিয়া: আজ থেকে আমার হৃদয় ভেঙে গেছে।" },
+  { page: 151, type: "dialogue", speaker: "CATHLEEN", en: "Did you see Bartley?", bn: "ক্যাথলিন: তুমি বার্টলিকে দেখেছ?" },
+  { page: 151, type: "dialogue", speaker: "MAURYA", en: "I seen the fearfulest thing.", bn: "মৌরিয়া: আমি সবচেয়ে ভয়ংকর জিনিস দেখেছি।" },
+  { page: 151, type: "dialogue", speaker: "CATHLEEN", en: "God forgive you; he's riding the mare now over the green head, and the gray pony behind him.", bn: "ক্যাথলিন: ঈশ্বর তোমাকে ক্ষমা করুন; সে সবুজ মাথার ওপর দিয়ে ঘোড়া চালাচ্ছে, ধূসর টাট্টু পেছনে।" },
+  { page: 151, type: "dialogue", speaker: "MAURYA", en: "The gray pony behind him ...", bn: "মৌরিয়া: ধূসর টাট্টু তার পেছনে..." },
+  { page: 151, type: "dialogue", speaker: "CATHLEEN", en: "What is it ails you, at all?", bn: "ক্যাথলিন: তোমার কী হয়েছে?" },
+  { page: 151, type: "dialogue", speaker: "MAURYA", en: "I've seen the fearfulest thing any person has seen, since the day Bride Dara seen the dead man with the child in his arms.", bn: "মৌরিয়া: ব্রাইড ডারা মৃত লোককে কোলে শিশু নিয়ে দেখার দিন থেকে সবচেয়ে ভয়ংকর জিনিস আমি দেখেছি।" },
+  { page: 151, type: "dialogue", speaker: "NORA", en: "Tell us what it is you seen.", bn: "নোরা: তুমি কী দেখেছ বলো।" },
+  { page: 151, type: "dialogue", speaker: "MAURYA", en: "I went down to the spring well, and I stood there saying a prayer to myself. Then Bartley came along, and he riding on the red mare with the gray pony behind him. The Son of God spare us, Nora!", bn: "মৌরিয়া: আমি ঝরনার কূয়ার কাছে গিয়ে প্রার্থনা করছিলাম। তখন বার্টলি এল, লাল ঘোড়ায় চড়ছিল, ধূসর টাট্টু পেছনে। ঈশ্বরের পুত্র আমাদের রক্ষা করুন, নোরা!" },
+  { page: 151, type: "dialogue", speaker: "CATHLEEN", en: "What is it you seen?", bn: "ক্যাথলিন: তুমি কী দেখেছ?" },
+  { page: 151, type: "dialogue", speaker: "MAURYA", en: "I seen Michael himself.", bn: "মৌরিয়া: আমি স্বয়ং মাইকেলকে দেখেছি।" },
+  { page: 151, type: "sfx", text: "Eerie high tone", sfx: "bell" },
+  { page: 151, type: "dialogue", speaker: "CATHLEEN", en: "You did not, mother; it wasn't Michael you seen, for his body is after being found in the far north, and he's got a clean burial by the grace of God.", bn: "ক্যাথলিন: না মা; তুমি মাইকেলকে দেখো নি, তার লাশ সুদূর উত্তরে পাওয়া গেছে, সে পবিত্র সমাধি পেয়েছে।" },
+  { page: 151, type: "dialogue", speaker: "MAURYA", en: "I'm after seeing him this day, and he riding and galloping. Bartley came first on the red mare; and I tried to say God speed you, but something choked the words in my throat.", bn: "মৌরিয়া: আমি আজই তাকে দেখেছি, ঘোড়া ছুটিয়ে যাচ্ছিল। বার্টলি প্রথমে লাল ঘোড়ায় এল; আমি বলতে চেয়েছিলাম ঈশ্বর তোমার সহায় হোন, কিন্তু গলায় কথা আটকে গেল।" },
+
+  { page: 152, type: "dialogue", speaker: "MAURYA", en: "I looked up then, and I crying, at the gray pony, and there was Michael upon it—with fine clothes on him, and new shoes on his feet.", bn: "মৌরিয়া: তখন কাঁদতে কাঁদতে ধূসর টাট্টুর দিকে তাকালাম, দেখলাম তার ওপর মাইকেল—সুন্দর পোশাক পরা, পায়ে নতুন জুতো।" },
+  { page: 152, type: "dialogue", speaker: "CATHLEEN", en: "It's destroyed we are from this day. It's destroyed, surely.", bn: "ক্যাথলিন: আজ থেকে আমরা ধ্বংস হয়ে গেছি। নিশ্চয়ই ধ্বংস হয়েছি।" },
+  { page: 152, type: "dialogue", speaker: "NORA", en: "Didn't the young priest say the Almighty God wouldn't leave her destitute with no son living?", bn: "নোরা: যাজক কি বলেন নি ঈশ্বর তাকে জীবিত পুত্র ছাড়া নিঃসঙ্গ করবেন না?" },
+  { page: 152, type: "sfx", text: "Slow distant bell; storm builds", sfx: "wind" },
+  { page: 152, type: "dialogue", speaker: "MAURYA", en: "It's little the like of him knows of the sea. Bartley will be lost now, and let you call in Eamon and make me a good coffin out of the white boards, for I won't live after them. I've had a husband, and a husband's father, and six sons in this house—six fine men, though it was a hard birth I had with every one of them. There were Stephen, and Shawn, were lost in the great wind, and found after in the Bay of Gregory of the Golden Mouth, and carried up the two of them on the one plank, and in by that door.", bn: "মৌরিয়া: ও সমুদ্রের কী জানে। বার্টলি এখন হারিয়ে যাবে, ইমনকে ডেকে সাদা তক্তায় আমার কফিন বানাও, কারণ তাদের পর আমি বাঁচব না। আমার স্বামী, শ্বশুর আর ছ'টি ছেলে ছিল—ছ'জন সৎ লোক। স্টিফেন আর শন große ঝড়ে হারিয়ে গিয়েছিল, পরে গ্রেগরি উপসাগরে পাওয়া গিয়েছিল, একই তক্তায় তুলে এই দরজা দিয়ে আনা হয়েছিল।" },
+  { page: 152, type: "sfx", text: "Faint cry from far off", sfx: "wind" },
+  { page: 152, type: "dialogue", speaker: "NORA", en: "Did you hear that, Cathleen? Did you hear a noise in the north-east?", bn: "নোরা: তুমি কি শুনলে, ক্যাথলিন? উত্তর-পূর্বে শব্দ শুনলে?" },
+  { page: 152, type: "dialogue", speaker: "CATHLEEN", en: "There's some one after crying out by the seashore.", bn: "ক্যাথলিন: সমুদ্রতীরে কেউ চিৎকার করছে।" },
+  { page: 152, type: "dialogue", speaker: "MAURYA", en: "There was Sheamus and his father, and his own father again, were lost in a dark night, and not a stick or sign was seen of them when the sun went up. There was Patch after was drowned out of a curagh that turned over. I was sitting here with Bartley, and he a baby, lying on my two knees, and I seen two women, and three women,", bn: "মৌরিয়া: শেমাস আর তার বাবা, আর তার নিজের বাবাও অন্ধকার রাতে হারিয়ে গিয়েছিল, সূর্য উঠলে চিহ্নও দেখা যায় নি। এরপর প্যাচ উল্টে যাওয়া কুরাঘ নৌকা থেকে ডুবে গিয়েছিল। আমি এখানে শিশু বার্টলিকে কোলে নিয়ে বসেছিলাম, দেখলাম দুই নারী, তিন নারী," },
+
+  { page: 153, type: "dialogue", speaker: "MAURYA", en: "and four women coming in, and they crossing themselves, and not saying a word. I looked out then, and there were men coming after them, and they holding a thing in the half of a red sail, and water dripping out of it—it was a dry day, Nora—and leaving a track to the door.", bn: "মৌরিয়া: আর চার নারী আসছে, বুক-crossing করছে, একটি কথাও বলছে না। তখন পুরুষরা লাল পালের অর্ধেকের মধ্যে কিছু ধরে আসছে, তা থেকে জল ঝরছে—সেদিন শুকনো দিন ছিল, নোরা—আর দরজা পর্যন্ত দাগ রেখে যাচ্ছে।" },
+  { page: 153, type: "sfx", text: "Door opens softly; shuffling feet", sfx: "door" },
+  { page: 153, type: "dialogue", speaker: "MAURYA", en: "Is it Patch, or Michael, or what is it at all?", bn: "মৌরিয়া: এটা প্যাচ, না মাইকেল, নাকি কী?" },
+  { page: 153, type: "dialogue", speaker: "CATHLEEN", en: "Michael is after being found in the far north, and when he is found there how could he be here in this place?", bn: "ক্যাথলিন: মাইকেল সুদূর উত্তরে পাওয়া গেছে, সেখানে পাওয়া গেলে সে এখানে কী করে আসবে?" },
+  { page: 153, type: "dialogue", speaker: "MAURYA", en: "There does be a power of young men floating round in the sea, and what way would they know if it was Michael they had, or another man like him, for when a man is nine days in the sea, and the wind blowing, it's hard set his own mother would be to say what man was in it.", bn: "মৌরিয়া: সমুদ্রে অনেক তরুণ ভেসে বেড়ায়, তারা কী করে জানবে এ মাইকেল না অন্য কেউ, কারণ ন'দিন সমুদ্রে থাকলে তার নিজের মাও বলতে পারবে না এতে কোন লোক ছিল।" },
+  { page: 153, type: "dialogue", speaker: "CATHLEEN", en: "It's Michael, God spare him, for they're after sending us a bit of his clothes from the far north.", bn: "ক্যাথলিন: এটা মাইকেল, ঈশ্বর তার মঙ্গল করুন, তারা উত্তর থেকে তার কাপড়ের টুকরো পাঠিয়েছে।" },
+  { page: 153, type: "sfx", text: "Dripping water; heavy boots outside", sfx: "water" },
+  { page: 153, type: "dialogue", speaker: "NORA", en: "They're carrying a thing among them and there's water dripping out of it and leaving a track by the big stones.", bn: "নোরা: তারা একটা জিনিস বহন করছে, তা থেকে জল ঝরে বড় পাথরের পাশে দাগ কাটছে।" },
+  { page: 153, type: "dialogue", speaker: "CATHLEEN", en: "Is it Bartley it is?", bn: "ক্যাথলিন: এটা কি বার্টলি?" },
+  { page: 153, type: "dialogue", speaker: "ONE OF THE WOMEN", en: "It is surely. God rest his soul.", bn: "এক নারী: নিশ্চয়ই। ঈশ্বর তার আত্মার শান্তি দিন।" },
+  { page: 153, type: "dialogue", speaker: "CATHLEEN", en: "What way was he drowned?", bn: "ক্যাথলিন: সে কীভাবে ডুবল?" },
+  { page: 153, type: "dialogue", speaker: "ONE OF THE WOMEN", en: "The gray pony knocked him into the sea, and he was washed out where there is a great surf on the white rocks.", bn: "এক নারী: ধূসর টাট্টু তাকে সমুদ্রে ঠেলে দেয়, সাদা পাথরের প্রচণ্ড ঢেউয়ে সে ভেসে যায়।" },
+
+  { page: 154, type: "sfx", text: "Low group keening; sea grows calm", sfx: "keening" },
+  { page: 154, type: "dialogue", speaker: "MAURYA", en: "They're all gone now, and there isn't anything more the sea can do to me. I'll have no call now to be up crying and praying when the wind breaks from the south, and you can hear the surf is in the east, and the surf is in the west. I'll have no call now to be going down and getting Holy Water in the dark nights after Samhain, and I won't care what way the sea is when the other women will be keening. Give me the Holy Water, Nora, there's a small sup still on the dresser.", bn: "মৌরিয়া: সবাই চলে গেছে, সমুদ্র আমার আর কোনো ক্ষতি করতে পারবে না। দক্ষিণ থেকে বাতাস ছুটলে আমার আর উঠে কাঁদতে ও প্রার্থনা করতে হবে না। সামহেইনের পর অন্ধকার রাতে পবিত্র জল আনতেও হবে না। পবিত্র জল দাও, নোরা, ড্রেসারের ওপর অল্প আছে।" },
+  { page: 154, type: "dialogue", speaker: "MAURYA", en: "It isn't that I haven't prayed for you, Bartley, to the Almighty God. It isn't that I haven't said prayers in the dark night till you wouldn't know what I'd be saying; but it's a great rest I'll have now, and it's time surely. It's a great rest I'll have now, and great sleeping in the long nights after Samhain, if it's only a bit of wet flour we do have to eat, and maybe a fish that would be stinking.", bn: "মৌরিয়া: এটা নয় যে আমি তোমার জন্য প্রার্থনা করিনি, বার্টলি। অন্ধকার রাতে আমি প্রার্থনা করিনি তা নয়; কিন্তু এখন আমার অনেক বিশ্রাম হবে, সময় হয়েছে। সামহেইনের পর দীর্ঘ রাতে গভীর ঘুম হবে, যদিও খেতে শুধু ভেজা ময়দা আর পচা মাছ থাকবে।" },
+  { page: 154, type: "dialogue", speaker: "CATHLEEN", en: "Maybe yourself and Eamon would make a coffin when the sun rises. We have fine white boards herself bought, God help her, thinking Michael would be found, and I have a new cake you can eat while you'll be working.", bn: "ক্যাথলিন: সূর্য উঠলে তুমি আর ইমন কফিন বানাতে পারবে। সে নিজে সাদা তক্তা কিনেছিল, ভেবেছিল মাইকেল পাওয়া যাবে, আর আমার কাছে নতুন পিঠা আছে যা কাজের সময় খেতে পারবে।" },
+
+  { page: 155, type: "dialogue", speaker: "THE OLD MAN", en: "Are there nails with them?", bn: "বৃদ্ধ: এগুলোর সাথে পেরেক আছে?" },
+  { page: 155, type: "dialogue", speaker: "CATHLEEN", en: "There are not, Colum; we didn't think of the nails.", bn: "ক্যাথলিন: নেই, কলাম; আমরা পেরেকের কথা ভাবিনি।" },
+  { page: 155, type: "dialogue", speaker: "ANOTHER MAN", en: "It's a great wonder she wouldn't think of the nails, and all the coffins she's seen made already.", bn: "অন্য এক লোক: আশ্চর্যের যে সে পেরেকের কথা ভাবল না, অথচ কত কফিন বানানো দেখেছে।" },
+  { page: 155, type: "dialogue", speaker: "CATHLEEN", en: "It's getting old she is, and broken.", bn: "ক্যাথলিন: সে বুড়ো হয়ে যাচ্ছে, আর ভেঙে পড়েছে।" },
+  { page: 155, type: "dialogue", speaker: "NORA", en: "She's quiet now and easy; but the day Michael was drowned you could hear her crying out from this to the spring well. It's fonder she was of Michael, and would any one have thought that?", bn: "নোরা: সে এখন শান্ত; কিন্তু মাইকেল ডুবে যাওয়ার দিন এখান থেকে কূয়া পর্যন্ত চিৎকার শোনা যেত। সে মাইকেলকে বেশি ভালোবাসত, কেউ কি ভাবতে পারত?" },
+  { page: 155, type: "dialogue", speaker: "CATHLEEN", en: "An old woman will be soon tired with anything she will do, and isn't it nine days herself is after crying and keening, and making great sorrow in the house?", bn: "ক্যাথলিন: বৃদ্ধা তাড়াতাড়ি ক্লান্ত হয়ে যায়, আর সে তো ন'দিন ধরে কাঁদছে ও বিলাপ করছে।" },
+  { page: 155, type: "dialogue", speaker: "MAURYA", en: "They're all together this time, and the end is come. May the Almighty God have mercy on Bartley's soul, and on Michael's soul, and on the souls of Sheamus and Patch, and Stephen and Shawn; and may He have mercy on my soul, Nora, and on the soul of every one is left living in the world.", bn: "মৌরিয়া: এবার সবাই একসাথে, শেষ এসে গেছে। সর্বশক্তিমান ঈশ্বর বার্টলি, মাইকেল, শেমাস, প্যাচ, স্টিফেন ও শনের আত্মার প্রতি দয়া করুন; আর আমার ও পৃথিবীতে বেঁচে থাকা প্রত্যেকের আত্মার প্রতিও দয়া করুন।" },
+  { page: 155, type: "dialogue", speaker: "MAURYA", en: "Michael has a clean burial in the far north, by the grace of the Almighty God. Bartley will have a fine coffin out of the white boards, and a deep grave surely. What more can we want than that? No man at all can be living for ever, and we must be satisfied.", bn: "মৌরিয়া: ঈশ্বরের কৃপায় মাইকেল উত্তরে পবিত্র সমাধি পেয়েছে। সাদা তক্তায় বার্টলির সুন্দর কফিন হবে, গভীর কবর হবে। এর চেয়ে আর কী চাই? কোনো মানুষই চিরকাল বাঁচে না, আমাদের সন্তুষ্ট থাকতেই হবে।" }
 ];
-function playEffect(cue){
-  const key=cue.startsWith('MUSIC')?cue.replace(/^MUSIC:/,'MUSIC '):cue.slice(4).toLowerCase();
-  return EFFECTS.find(([re])=>re.test(key))[1]();
-}
 
-// Turns the exported Markdown script into pages of lines.
-function parseScript(md){
-  const pages=[], bnDigits='০১২৩৪৫৬৭৮৯';
-  let page=null, bangla=false;
-  const pageFor=n=>pages.find(p=>p.n===n)||(pages.push({n,en:[],bn:[]}),pages[pages.length-1]);
-  for(let raw of md.replace(/\r/g,'').split('\n')){
-    let t=raw.replace(/\\(?=\W)/g,'').trim();
-    if(!t)continue;
-    if(t.startsWith('#')){
-      const title=t.replace(/^#+\s*/,'').replace(/\*/g,'');
-      if(/Bengali|বাংলা/.test(title))bangla=true;
-      const m=title.match(/(?:Page|পৃষ্ঠা)\s*([0-9০-৯]+)/);
-      if(m)page=pageFor(+m[1].replace(/[০-৯]/g,d=>bnDigits.indexOf(d)));
-      continue;
-    }
-    if(!page)continue;
-    const cue=t.match(/^\**\[((?:SFX|MUSIC):[^\]]*)\]\**$/);
-    if(cue){if(!bangla)page.en.push({kind:'cue',text:cue[1]});continue;}
-    let who='',kind='speech';
-    const s=t.match(/^\*\*(.+?):\*\*\s*(.*)$/);
-    if(s){who=s[1];t=s[2];}
-    if(/^([*_])(?![*_])[^*_]+\1$/.test(t))kind='stage';
-    const text=t.replace(/[*_]/g,'');
-    (bangla?page.bn:page.en).push({kind,who,text});
+// =====================================================
+// 2. WEB AUDIO API PROCEDURAL SFX ENGINE
+// =====================================================
+let audioCtx = null;
+let sfxGainNode = null;
+let activeNodes = [];
+
+function initAudio() {
+  if (!audioCtx) {
+    audioCtx = new (window.AudioContext || window.webkitAudioContext)();
+    sfxGainNode = audioCtx.createGain();
+    sfxGainNode.gain.value = parseFloat(document.getElementById("sfxVol").value) * 0.4;
+    sfxGainNode.connect(audioCtx.destination);
   }
-  // Pair each English line with its Bengali line, page by page.
-  for(const p of pages){
-    let j=0,last=null; p.lines=[];
-    for(const e of p.en){
-      if(e.kind==='cue'){p.lines.push(e);continue;}
-      // An extra Bengali stage direction joins the previous line.
-      while(last&&p.bn[j]&&p.bn[j].kind==='stage'&&e.kind!=='stage'){last.bn.text+=' ('+p.bn[j++].text+')';}
-      const b=(e.kind==='stage'&&p.bn[j]&&p.bn[j].kind!=='stage')?null:p.bn[j];
-      if(b)j++;
-      last={...e,bn:b?{...b}:null}; p.lines.push(last);
+  if (audioCtx.state === "suspended") audioCtx.resume();
+}
+
+function stopAllSfx() {
+  activeNodes.forEach(n => {
+    try { n.stop(); } catch (e) {}
+    try { n.disconnect(); } catch (e) {}
+  });
+  activeNodes = [];
+}
+
+function playSfx(type) {
+  initAudio();
+  const now = audioCtx.currentTime;
+  const dur = 2.2;
+
+  if (type === "wave" || type === "wind" || type === "water") {
+    const bufferSize = audioCtx.sampleRate * dur;
+    const buffer = audioCtx.createBuffer(1, bufferSize, audioCtx.sampleRate);
+    const data = buffer.getChannelData(0);
+    for (let i = 0; i < bufferSize; i++) {
+      data[i] = (Math.random() * 2 - 1) * 0.5;
     }
-    while(last&&last.bn&&p.bn[j])last.bn.text+=' '+p.bn[j++].text;
+    const noise = audioCtx.createBufferSource();
+    noise.buffer = buffer;
+
+    const filter = audioCtx.createBiquadFilter();
+    filter.type = type === "wind" ? "bandpass" : "lowpass";
+    filter.frequency.setValueAtTime(type === "wind" ? 350 : 450, now);
+    filter.frequency.linearRampToValueAtTime(type === "wave" ? 220 : 600, now + dur * 0.4);
+    filter.frequency.linearRampToValueAtTime(180, now + dur);
+
+    const gain = audioCtx.createGain();
+    gain.gain.setValueAtTime(0.01, now);
+    gain.gain.linearRampToValueAtTime(type === "wind" ? 0.45 : 0.7, now + 0.6);
+    gain.gain.linearRampToValueAtTime(0.01, now + dur);
+
+    noise.connect(filter);
+    filter.connect(gain);
+    gain.connect(sfxGainNode);
+    noise.start(now);
+    noise.stop(now + dur);
+    activeNodes.push(noise);
+  } else if (type === "flute" || type === "bell" || type === "keening" || type === "door") {
+    const osc = audioCtx.createOscillator();
+    const gain = audioCtx.createGain();
+    if (type === "flute") {
+      osc.type = "sine";
+      osc.frequency.setValueAtTime(293.66, now);
+      osc.frequency.linearRampToValueAtTime(349.23, now + 1.0);
+      osc.frequency.linearRampToValueAtTime(293.66, now + 2.0);
+    } else if (type === "bell") {
+      osc.type = "triangle";
+      osc.frequency.setValueAtTime(440, now);
+    } else if (type === "keening") {
+      osc.type = "sine";
+      osc.frequency.setValueAtTime(520, now);
+      osc.frequency.linearRampToValueAtTime(580, now + 0.8);
+      osc.frequency.linearRampToValueAtTime(490, now + 1.8);
+    } else {
+      // door creak
+      osc.type = "sawtooth";
+      osc.frequency.setValueAtTime(110, now);
+      osc.frequency.linearRampToValueAtTime(160, now + 0.5);
+      osc.frequency.linearRampToValueAtTime(120, now + 1.0);
+    }
+    gain.gain.setValueAtTime(0.001, now);
+    gain.gain.linearRampToValueAtTime(0.25, now + 0.15);
+    gain.gain.exponentialRampToValueAtTime(0.001, now + dur);
+
+    osc.connect(gain);
+    gain.connect(sfxGainNode);
+    osc.start(now);
+    osc.stop(now + dur);
+    activeNodes.push(osc);
   }
-  return pages.sort((a,b)=>a.n-b.n);
 }
-if(typeof module!=='undefined')module.exports=parseScript;
 
-const $=id=>document.getElementById(id);
-let pages=[],p=0,i=0,playing=false,run=0;
-const store={get:k=>{try{return localStorage.getItem(k)}catch{return null}},set:(k,v)=>{try{localStorage.setItem(k,v)}catch{}}};
+// =====================================================
+// 3. SPEECH SYNTHESIS & PLAYER CONTROLLER
+// =====================================================
+let currentIndex = 0;
+let isPlaying = false;
+let isPaused = false;
+let voices = [];
+let selectedVoices = {};
 
-function load(md){
-  pages=parseScript(md);
-  if(!pages.length)return askFile('That file has no “Page” headings. Choose the exported script.');
-  $('page').innerHTML=pages.map((x,n)=>`<option value="${n}">${x.n}</option>`).join('');
-  const [sp,si]=(store.get('pos')||'0,0').split(',').map(Number);
-  p=pages[sp]?sp:0;i=pages[p].lines[si]?si:0;render();
+function loadVoices() {
+  voices = window.speechSynthesis.getVoices();
+  const enVoices = voices.filter(v => v.lang.startsWith("en"));
+  const pick = (pref) => enVoices.find(v => v.name.toLowerCase().includes(pref)) || enVoices[0] || voices[0];
+
+  selectedVoices = {
+    NARRATOR: pick("google uk english male") || pick("daniel") || enVoices[0],
+    MAURYA:   pick("google uk english female") || pick("moira") || enVoices[1] || enVoices[0],
+    CATHLEEN: pick("google uk english female") || pick("kate") || enVoices[2] || enVoices[0],
+    NORA:     pick("google us english") || pick("samantha") || enVoices[3] || enVoices[0],
+    BARTLEY:  pick("google uk english male") || pick("alex") || enVoices[0]
+  };
 }
-function askFile(msg){$('text').prepend($('status'));$('status').textContent=msg;$('file').hidden=false;}
-$('file').onchange=async e=>{const md=await e.target.files[0].text();store.set('script',md);store.set('pos','0,0');location.reload();};
 
-function render(){
-  $('page').value=p;
-  $('text').replaceChildren(...pages[p].lines.map((l,n)=>{
-    const d=document.createElement('div');d.className='line '+l.kind;
-    if(l.kind==='cue')d.textContent='♪ '+l.text;
-    else for(const [lang,x] of [['en',l],['bn',l.bn]]){
-      if(!x)continue;
-      const s=document.createElement('span');s.className=lang;s.lang=lang;
-      if(x.who){const w=document.createElement('span');w.className='who';w.textContent=x.who+': ';s.append(w);}
-      s.append(x.text);d.append(s);
+window.speechSynthesis.onvoiceschanged = loadVoices;
+loadVoices();
+
+function renderScriptList() {
+  const pane = document.getElementById("scriptPane");
+  pane.innerHTML = "";
+  SCRIPT.forEach((item, idx) => {
+    const div = document.createElement("div");
+    div.id = "line-" + idx;
+
+    if (item.type === "sfx") {
+      div.className = "sfx-tag";
+      div.textContent = `🔊 [SFX: ${item.text}]`;
+    } else {
+      div.innerHTML = `
+        <div class="page-badge">Page ${item.page}</div>
+        <div class="speaker">${item.speaker}</div>
+        <div class="line-en">${item.en}</div>
+        <div class="line-bn">${item.bn}</div>
+      `;
     }
-    d.onclick=()=>{i=n;playing?start():mark();};
-    return d;
-  }));
-  mark();
-}
-function mark(){
-  [...$('text').children].forEach((d,n)=>d.classList.toggle('on',n===i));
-  $('text').children[i]?.scrollIntoView({block:'center'});
-  store.set('pos',p+','+i);
-}
-const wait=s=>new Promise(r=>setTimeout(r,s*1000));
-
-// A recording at audio/<lang>/<page>-<line>.mp3 is used if present; otherwise the phone's voice reads.
-function recorded(lang){
-  return new Promise(res=>{
-    const a=new Audio(`audio/${lang}/${pages[p].n}-${i+1}.mp3`);
-    a.playbackRate=+$('rate').value;recorded.now=a;
-    a.onended=()=>res(true);a.onerror=()=>res(false);a.play().catch(()=>res(false));
+    pane.appendChild(div);
   });
 }
-async function speak(text,lang,id){
-  // Short pieces avoid the browser cutting off long speeches.
-  for(const part of text.match(/[^.!?।]+[.!?।"”]*\s*/g)||[text]){
-    if(id!==run)return;
-    await new Promise(res=>{
-      const u=new SpeechSynthesisUtterance(part);
-      u.lang=lang==='bn'?'bn-IN':'en-IN';u.rate=+$('rate').value;
-      const v=speechSynthesis.getVoices().find(v=>v.lang.replace('_','-').startsWith(lang));
-      if(v)u.voice=v;
-      else if(lang==='bn')$('status').textContent='No Bengali voice found on this device.',$('text').before($('status'));
-      u.onend=u.onerror=res;speak.now=u;speechSynthesis.speak(u);
-    });
-  }
-}
-function stop(){run++;playing=false;speechSynthesis.cancel();recorded.now?.pause();$('play').textContent='Play';}
-async function start(){
-  stop();playing=true;$('play').textContent='Pause';
-  const id=run;audio();
-  while(id===run){
-    mark();
-    const l=pages[p].lines[i],mode=$('mode').value;
-    if(l.kind==='cue'){if($('sfx').checked)await wait(playEffect(l.text));}
-    else for(const [lang,x] of [['en',l],['bn',l.bn]]){
-      if(!x||id!==run||(mode!=='both'&&mode!==lang))continue;
-      if(!await recorded(lang)&&id===run)await speak((x.who?x.who+'. ':'')+x.text,lang,id);
-    }
-    if(id!==run)return;
-    if(i<pages[p].lines.length-1)i++;
-    else if(p<pages.length-1){p++;i=0;render();}
-    else return stop();
-  }
-}
-function step(d){
-  if(!pages.length)return;
-  const was=playing;stop();
-  i+=d;
-  if(i<0){if(p){p--;i=pages[p].lines.length-1;render();}else i=0;}
-  else if(i>=pages[p].lines.length){if(p<pages.length-1){p++;i=0;render();}else i--;}
-  mark();if(was)start();
-}
-$('play').onclick=()=>pages.length&&(playing?stop():start());
-$('prev').onclick=()=>step(-1);
-$('next').onclick=()=>step(1);
-$('page').onchange=e=>{stop();p=+e.target.value;i=0;render();};
-$('mode').onchange=e=>{stop();document.body.dataset.mode=e.target.value;};
 
-$('load').onclick=()=>$('file').click();
-const pasted=$('script').textContent.trim(), saved=store.get('script');
-if(pasted||saved)load(pasted||saved);
-else askFile('Choose your exported script (.md).');
-</script>
-</body>
-</html>
+function updateProgress() {
+  const pct = ((currentIndex + 1) / SCRIPT.length) * 100;
+  document.getElementById("progressBar").style.width = pct + "%";
+}
+
+function highlightLine(idx) {
+  document.querySelectorAll(".active-line").forEach(el => el.classList.remove("active-line"));
+  const el = document.getElementById("line-" + idx);
+  if (el) {
+    el.classList.add("active-line");
+    el.scrollIntoView({ behavior: "smooth", block: "center" });
+  }
+}
+
+function playStep() {
+  if (!isPlaying || currentIndex >= SCRIPT.length) {
+    if (currentIndex >= SCRIPT.length) {
+      stopAudiobook();
+      document.getElementById("statusBar").textContent = "🎉 Audiobook finished. Well done!";
+    }
+    return;
+  }
+
+  const item = SCRIPT[currentIndex];
+  highlightLine(currentIndex);
+  updateProgress();
+
+  if (item.type === "sfx") {
+    playSfx(item.sfx);
+    document.getElementById("statusBar").textContent = `🔊 Sound Effect: ${item.text}`;
+    currentIndex++;
+    setTimeout(playStep, 1800);
+    return;
+  }
+
+  // Update side panel
+  document.getElementById("nowPlaying").innerHTML = `
+    <strong style="color:#e6c36a;">Page ${item.page} — ${item.speaker}</strong><br/>
+    <em>${item.en}</em><br/><br/>
+    <span style="color:#b9cde0;">${item.bn}</span>
+  `;
+  document.getElementById("statusBar").textContent = `Playing Page ${item.page}: ${item.speaker}`;
+
+  // Speak
+  const utter = new SpeechSynthesisUtterance(item.en);
+  utter.lang = "en-GB";
+  const roleVoice = selectedVoices[item.speaker] || selectedVoices.NARRATOR;
+  if (roleVoice) utter.voice = roleVoice;
+  utter.rate = parseFloat(document.getElementById("speed").value);
+
+  if (item.speaker === "MAURYA" || item.speaker === "THE OLD MAN") {
+    utter.pitch = 0.75;
+  } else if (item.speaker === "NORA") {
+    utter.pitch = 1.25;
+  } else if (item.speaker === "BARTLEY") {
+    utter.pitch = 0.85;
+  } else {
+    utter.pitch = 1.0;
+  }
+
+  utter.onend = () => {
+    if (!isPlaying) return;
+    currentIndex++;
+    setTimeout(playStep, 250);
+  };
+
+  utter.onerror = (e) => {
+    console.warn("Speech error:", e);
+    if (isPlaying) {
+      currentIndex++;
+      setTimeout(playStep, 200);
+    }
+  };
+
+  window.speechSynthesis.speak(utter);
+}
+
+function startAudiobook() {
+  initAudio();
+  if (isPaused) {
+    isPaused = false;
+    isPlaying = true;
+    document.getElementById("btnPause").disabled = false;
+    document.getElementById("btnPlay").textContent = "▶ Playing...";
+    window.speechSynthesis.resume();
+    return;
+  }
+  if (isPlaying) return;
+  isPlaying = true;
+  document.getElementById("btnPlay").disabled = true;
+  document.getElementById("btnPause").disabled = false;
+  document.getElementById("btnPlay").textContent = "▶ Playing...";
+  playStep();
+}
+
+function pauseAudiobook() {
+  if (!isPlaying) return;
+  isPaused = true;
+  isPlaying = false;
+  window.speechSynthesis.pause();
+  stopAllSfx();
+  document.getElementById("btnPause").disabled = true;
+  document.getElementById("btnPlay").disabled = false;
+  document.getElementById("btnPlay").textContent = "▶ Resume";
+  document.getElementById("statusBar").textContent = "⏸ Paused.";
+}
+
+function stopAudiobook() {
+  isPlaying = false;
+  isPaused = false;
+  window.speechSynthesis.cancel();
+  stopAllSfx();
+  document.getElementById("btnPlay").disabled = false;
+  document.getElementById("btnPause").disabled = true;
+  document.getElementById("btnPlay").textContent = "▶ Start Audiobook";
+}
+
+// Event Listeners
+document.getElementById("btnPlay").addEventListener("click", startAudiobook);
+document.getElementById("btnPause").addEventListener("click", pauseAudiobook);
+document.getElementById("btnPrev").addEventListener("click", () => {
+  window.speechSynthesis.cancel();
+  stopAllSfx();
+  currentIndex = Math.max(0, currentIndex - 1);
+  if (isPlaying) playStep();
+  else highlightLine(currentIndex);
+});
+document.getElementById("btnNext").addEventListener("click", () => {
+  window.speechSynthesis.cancel();
+  stopAllSfx();
+  currentIndex = Math.min(SCRIPT.length - 1, currentIndex + 1);
+  if (isPlaying) playStep();
+  else highlightLine(currentIndex);
+});
+
+document.getElementById("speed").addEventListener("input", (e) => {
+  document.getElementById("speedVal").textContent = e.target.value + "x";
+});
+document.getElementById("sfxVol").addEventListener("input", (e) => {
+  if (sfxGainNode) sfxGainNode.gain.value = parseFloat(e.target.value) * 0.4;
+});
+
+// Initialize UI
+renderScriptList();
